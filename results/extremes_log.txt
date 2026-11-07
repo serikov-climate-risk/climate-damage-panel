@@ -1,0 +1,32 @@
+    n  corr_level  corr_anomaly  mean_difference_K
+39277       0.992         0.882               0.53
+                spec                     indicator             per  effect     se       t
+      single hazards                     heat_days         10 days -0.0035 0.0026 -1.3600
+      single hazards                      dry_days         10 days  0.0007 0.0009  0.7081
+      single hazards                          pext          100 mm -0.0017 0.0046 -0.3633
+      single hazards                      wet_days         10 days -0.0018 0.0021 -0.8633
+      single hazards                          tvar             1 K  0.0063 0.0134  0.4686
+      single hazards +1 K mean temperature at 10 C             1 K -0.0051 0.0062 -0.8367
+      single hazards +1 K mean temperature at 25 C             1 K -0.0170 0.0231 -0.7354
+compound hot and dry                      hot_days         10 days -0.0025 0.0019 -1.2889
+compound hot and dry                      dry_days         10 days  0.0012 0.0010  1.2093
+compound hot and dry                       hot_dry         10 days -0.0034 0.0041 -0.8176
+compound hot and dry                          pext          100 mm -0.0019 0.0046 -0.3983
+compound hot and dry                      wet_days         10 days -0.0017 0.0021 -0.8243
+compound hot and dry                          tvar             1 K  0.0057 0.0133  0.4313
+compound hot and dry +1 K mean temperature at 10 C             1 K -0.0043 0.0061 -0.7025
+compound hot and dry +1 K mean temperature at 25 C             1 K -0.0134 0.0216 -0.6190
+record-breaking heat                     heat_days         10 days -0.0032 0.0021 -1.5433
+record-breaking heat                      dry_days         10 days  0.0005 0.0013  0.3851
+record-breaking heat                          pext          100 mm -0.0029 0.0075 -0.3828
+record-breaking heat                      wet_days         10 days -0.0017 0.0025 -0.6899
+record-breaking heat                          tvar             1 K  0.0040 0.0151  0.2641
+record-breaking heat                     tx_record one record year -0.0135 0.0099 -1.3607
+record-breaking heat +1 K mean temperature at 10 C             1 K -0.0062 0.0075 -0.8188
+record-breaking heat +1 K mean temperature at 25 C             1 K -0.0242 0.0291 -0.8314
+                             model  regressors    rmse  vs_no_weather_pct
+                        no weather           0 0.08869            0.00000
+mean temperature and precipitation          12 0.08913            0.48593
+                  + single hazards          32 0.08937            0.75687
+            + compound hot and dry          36 0.08939            0.78035
+            + record-breaking heat          36 0.08938            0.77464

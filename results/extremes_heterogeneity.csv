@@ -1,0 +1,17 @@
+spec,case,indicator,per,se_kind,effect,se,n
+compound hot and dry,poorer half,hot_days,10 days,cluster,0.0010570769384298088,0.0020406489709208445,15046
+compound hot and dry,poorer half,dry_days,10 days,cluster,0.0012428108648125246,0.0019581018174401926,15046
+compound hot and dry,poorer half,hot_dry,10 days,cluster,0.001584404073191976,0.00564773303607955,15046
+compound hot and dry,poorer half,pext,100 mm,cluster,0.002837048374918694,0.008633916558513687,15046
+compound hot and dry,poorer half,wet_days,10 days,cluster,0.001911713278994002,0.002622440235946607,15046
+compound hot and dry,poorer half,tvar,1 K,cluster,0.0033435956569739453,0.020940305419883346,15046
+compound hot and dry,poorer half,+1 K mean temperature at 10 C,1 K,cluster,-0.020336729460064533,0.013164300773516683,15046
+compound hot and dry,poorer half,+1 K mean temperature at 25 C,1 K,cluster,-0.026183779688085412,0.032599625861143365,15046
+compound hot and dry,richer half,hot_days,10 days,cluster,-0.007181020441961715,0.002573278559025814,17669
+compound hot and dry,richer half,dry_days,10 days,cluster,5.1787718270400484e-05,0.0008687244756496632,17669
+compound hot and dry,richer half,hot_dry,10 days,cluster,-0.003858536174723772,0.0034792369857293945,17669
+compound hot and dry,richer half,pext,100 mm,cluster,-0.004802960842736483,0.0056508079770395915,17669
+compound hot and dry,richer half,wet_days,10 days,cluster,-0.005003627443253101,0.0024370217593209765,17669
+compound hot and dry,richer half,tvar,1 K,cluster,0.0029906187227804948,0.014221202509587784,17669
+compound hot and dry,richer half,+1 K mean temperature at 10 C,1 K,cluster,-0.004495835074189311,0.006363626482361085,17669
+compound hot and dry,richer half,+1 K mean temperature at 25 C,1 K,cluster,-0.006502627927844277,0.018639575928987073,17669

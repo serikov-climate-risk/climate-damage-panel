@@ -1,0 +1,665 @@
+spec,case,indicator,per,se_kind,effect,se,n,dropped
+compound hot and dry,ALB,hot_days,10 days,cluster,-0.0024822595745644647,0.0019348538994239325,32643,ALB
+compound hot and dry,ALB,dry_days,10 days,cluster,0.0012485989654939967,0.0010299923078456647,32643,ALB
+compound hot and dry,ALB,hot_dry,10 days,cluster,-0.0034115116161692223,0.004152603681515023,32643,ALB
+compound hot and dry,ALB,pext,100 mm,cluster,-0.0018656025340100624,0.004649311692605763,32643,ALB
+compound hot and dry,ALB,wet_days,10 days,cluster,-0.0017220809111095563,0.002089456287712728,32643,ALB
+compound hot and dry,ALB,tvar,1 K,cluster,0.005699730202552999,0.013279766573485874,32643,ALB
+compound hot and dry,ALB,+1 K mean temperature at 10 C,1 K,cluster,-0.004282813264233285,0.006080213052993347,32643,ALB
+compound hot and dry,ALB,+1 K mean temperature at 25 C,1 K,cluster,-0.013420858545552177,0.021620978469571984,32643,ALB
+compound hot and dry,ANT,hot_days,10 days,cluster,-0.002490053306668762,0.0019319460783060343,32715,ANT
+compound hot and dry,ANT,dry_days,10 days,cluster,0.0012444784418453028,0.0010290614873912207,32715,ANT
+compound hot and dry,ANT,hot_dry,10 days,cluster,-0.003379930146865024,0.004133922661555561,32715,ANT
+compound hot and dry,ANT,pext,100 mm,cluster,-0.0018521391810973425,0.004649803275261143,32715,ANT
+compound hot and dry,ANT,wet_days,10 days,cluster,-0.0017226794440558088,0.002089961825513225,32715,ANT
+compound hot and dry,ANT,tvar,1 K,cluster,0.0057241591527351695,0.01327093404927332,32715,ANT
+compound hot and dry,ANT,+1 K mean temperature at 10 C,1 K,cluster,-0.00426514951232981,0.006071413662416798,32715,ANT
+compound hot and dry,ANT,+1 K mean temperature at 25 C,1 K,cluster,-0.013358039326076942,0.021580006042717016,32715,ANT
+compound hot and dry,ARE,hot_days,10 days,cluster,-0.002561518324623295,0.0019383612227889299,32680,ARE
+compound hot and dry,ARE,dry_days,10 days,cluster,0.0012349874082513627,0.0010286847371793492,32680,ARE
+compound hot and dry,ARE,hot_dry,10 days,cluster,-0.003302348595208119,0.004131428710113364,32680,ARE
+compound hot and dry,ARE,pext,100 mm,cluster,-0.001838701251850912,0.004650170780173404,32680,ARE
+compound hot and dry,ARE,wet_days,10 days,cluster,-0.0017648310703546782,0.0020904022982580098,32680,ARE
+compound hot and dry,ARE,tvar,1 K,cluster,0.004771194471395486,0.013233941471405886,32680,ARE
+compound hot and dry,ARE,+1 K mean temperature at 10 C,1 K,cluster,-0.0043866994222799185,0.0060669337474936165,32680,ARE
+compound hot and dry,ARE,+1 K mean temperature at 25 C,1 K,cluster,-0.01398055704985783,0.02158004244383818,32680,ARE
+compound hot and dry,ARG,hot_days,10 days,cluster,-0.002524223307935271,0.0019340331448162156,32473,ARG
+compound hot and dry,ARG,dry_days,10 days,cluster,0.0011642896858748647,0.0010365880900914779,32473,ARG
+compound hot and dry,ARG,hot_dry,10 days,cluster,-0.003172040554614657,0.00414495637743093,32473,ARG
+compound hot and dry,ARG,pext,100 mm,cluster,-0.0015110255644937708,0.0046836621932352775,32473,ARG
+compound hot and dry,ARG,wet_days,10 days,cluster,-0.0017835828216835035,0.002095311616094103,32473,ARG
+compound hot and dry,ARG,tvar,1 K,cluster,0.005917300339035991,0.013312866051394949,32473,ARG
+compound hot and dry,ARG,+1 K mean temperature at 10 C,1 K,cluster,-0.004467409174920276,0.0061243044983154875,32473,ARG
+compound hot and dry,ARG,+1 K mean temperature at 25 C,1 K,cluster,-0.01414115325937636,0.021667774539884145,32473,ARG
+compound hot and dry,AUS,hot_days,10 days,cluster,-0.0025256446936418675,0.001953602725042947,32451,AUS
+compound hot and dry,AUS,dry_days,10 days,cluster,0.001222976975692098,0.001041720404491394,32451,AUS
+compound hot and dry,AUS,hot_dry,10 days,cluster,-0.0033650976935670606,0.004174176907451217,32451,AUS
+compound hot and dry,AUS,pext,100 mm,cluster,-0.0018564571951932372,0.004651823891169926,32451,AUS
+compound hot and dry,AUS,wet_days,10 days,cluster,-0.0017040238193029155,0.002116065360470585,32451,AUS
+compound hot and dry,AUS,tvar,1 K,cluster,0.005768299335652045,0.013317511670869189,32451,AUS
+compound hot and dry,AUS,+1 K mean temperature at 10 C,1 K,cluster,-0.004248031063985505,0.006161832988410463,32451,AUS
+compound hot and dry,AUS,+1 K mean temperature at 25 C,1 K,cluster,-0.013937225271067118,0.02213003031498621,32451,AUS
+compound hot and dry,AUT,hot_days,10 days,cluster,-0.002503310136250353,0.0019352054462082094,32562,AUT
+compound hot and dry,AUT,dry_days,10 days,cluster,0.001228163500026732,0.0010327237220473103,32562,AUT
+compound hot and dry,AUT,hot_dry,10 days,cluster,-0.0033568433721313426,0.004135304671304427,32562,AUT
+compound hot and dry,AUT,pext,100 mm,cluster,-0.0018458747780277056,0.004657047963876881,32562,AUT
+compound hot and dry,AUT,wet_days,10 days,cluster,-0.0017231397080513676,0.002090474655743407,32562,AUT
+compound hot and dry,AUT,tvar,1 K,cluster,0.005646419584098464,0.013332073175676392,32562,AUT
+compound hot and dry,AUT,+1 K mean temperature at 10 C,1 K,cluster,-0.00420580084098489,0.00609614171272134,32562,AUT
+compound hot and dry,AUT,+1 K mean temperature at 25 C,1 K,cluster,-0.01321676777184937,0.021591806217314106,32562,AUT
+compound hot and dry,AZE,hot_days,10 days,cluster,-0.0026162913909753335,0.0019226363333707567,32610,AZE
+compound hot and dry,AZE,dry_days,10 days,cluster,0.0011737686839621334,0.001024592170224978,32610,AZE
+compound hot and dry,AZE,hot_dry,10 days,cluster,-0.002256179784595024,0.003999193062887671,32610,AZE
+compound hot and dry,AZE,pext,100 mm,cluster,-0.0019461537996567388,0.004627533603451247,32610,AZE
+compound hot and dry,AZE,wet_days,10 days,cluster,-0.0015922620683035105,0.0020801834741470972,32610,AZE
+compound hot and dry,AZE,tvar,1 K,cluster,0.00700590024931284,0.013230179777744,32610,AZE
+compound hot and dry,AZE,+1 K mean temperature at 10 C,1 K,cluster,-0.004616889340892439,0.0060726958957270155,32610,AZE
+compound hot and dry,AZE,+1 K mean temperature at 25 C,1 K,cluster,-0.013477384740920383,0.0216075698979056,32610,AZE
+compound hot and dry,BEL,hot_days,10 days,cluster,-0.0024915909314333655,0.0019341842788768502,32634,BEL
+compound hot and dry,BEL,dry_days,10 days,cluster,0.001252371383956982,0.0010320947508723,32634,BEL
+compound hot and dry,BEL,hot_dry,10 days,cluster,-0.0034052897873321926,0.0041392643808676475,32634,BEL
+compound hot and dry,BEL,pext,100 mm,cluster,-0.001840802946433488,0.004648230992359853,32634,BEL
+compound hot and dry,BEL,wet_days,10 days,cluster,-0.001720479517207631,0.0020898994259101033,32634,BEL
+compound hot and dry,BEL,tvar,1 K,cluster,0.005707406645315478,0.013297712401182321,32634,BEL
+compound hot and dry,BEL,+1 K mean temperature at 10 C,1 K,cluster,-0.004339998334906897,0.00609232582387565,32634,BEL
+compound hot and dry,BEL,+1 K mean temperature at 25 C,1 K,cluster,-0.013394540521020968,0.021586506840443196,32634,BEL
+compound hot and dry,BGR,hot_days,10 days,cluster,-0.0024597513225612646,0.0019421625783832398,32267,BGR
+compound hot and dry,BGR,dry_days,10 days,cluster,0.0012313541358795665,0.0010298080645403402,32267,BGR
+compound hot and dry,BGR,hot_dry,10 days,cluster,-0.003347582036851317,0.004197558302518831,32267,BGR
+compound hot and dry,BGR,pext,100 mm,cluster,-0.0020303521561468568,0.004655503487150565,32267,BGR
+compound hot and dry,BGR,wet_days,10 days,cluster,-0.0017602478882167835,0.002093702469922211,32267,BGR
+compound hot and dry,BGR,tvar,1 K,cluster,0.005004335568389525,0.01338028991670307,32267,BGR
+compound hot and dry,BGR,+1 K mean temperature at 10 C,1 K,cluster,-0.004200965873251538,0.006229224506296727,32267,BGR
+compound hot and dry,BGR,+1 K mean temperature at 25 C,1 K,cluster,-0.013345108013253153,0.021693383325087055,32267,BGR
+compound hot and dry,BHS,hot_days,10 days,cluster,-0.002490053306668755,0.0019319827511354057,32711,BHS
+compound hot and dry,BHS,dry_days,10 days,cluster,0.0012444784418453078,0.0010290810213677139,32711,BHS
+compound hot and dry,BHS,hot_dry,10 days,cluster,-0.0033799301468650333,0.004134001133005021,32711,BHS
+compound hot and dry,BHS,pext,100 mm,cluster,-0.001852139181097348,0.004649891539324916,32711,BHS
+compound hot and dry,BHS,wet_days,10 days,cluster,-0.0017226794440558055,0.002090001497842433,32711,BHS
+compound hot and dry,BHS,tvar,1 K,cluster,0.0057241591527351955,0.013271185962424712,32711,BHS
+compound hot and dry,BHS,+1 K mean temperature at 10 C,1 K,cluster,-0.004265149512329771,0.006071528911946879,32711,BHS
+compound hot and dry,BHS,+1 K mean temperature at 25 C,1 K,cluster,-0.013358039326077244,0.021580415681346374,32711,BHS
+compound hot and dry,BIH,hot_days,10 days,cluster,-0.0024903155972241142,0.0019325632207806984,32676,BIH
+compound hot and dry,BIH,dry_days,10 days,cluster,0.0012332958978781383,0.0010295311179506505,32676,BIH
+compound hot and dry,BIH,hot_dry,10 days,cluster,-0.0032940624010421825,0.004151750209123091,32676,BIH
+compound hot and dry,BIH,pext,100 mm,cluster,-0.0018534134504858335,0.004649977172397558,32676,BIH
+compound hot and dry,BIH,wet_days,10 days,cluster,-0.0017276850909164832,0.0020905281655866914,32676,BIH
+compound hot and dry,BIH,tvar,1 K,cluster,0.005761976013877762,0.013282024824319857,32676,BIH
+compound hot and dry,BIH,+1 K mean temperature at 10 C,1 K,cluster,-0.004288235586688885,0.006082749906961753,32676,BIH
+compound hot and dry,BIH,+1 K mean temperature at 25 C,1 K,cluster,-0.013435831782734626,0.021601336398053433,32676,BIH
+compound hot and dry,BLR,hot_days,10 days,cluster,-0.0025011153052295837,0.0019322133443922668,32673,BLR
+compound hot and dry,BLR,dry_days,10 days,cluster,0.0012429385752552647,0.0010302510046204991,32673,BLR
+compound hot and dry,BLR,hot_dry,10 days,cluster,-0.0033519895083243224,0.004132906474787053,32673,BLR
+compound hot and dry,BLR,pext,100 mm,cluster,-0.0018783579110937237,0.0046442601887853934,32673,BLR
+compound hot and dry,BLR,wet_days,10 days,cluster,-0.0017230772890225394,0.0020905924077132014,32673,BLR
+compound hot and dry,BLR,tvar,1 K,cluster,0.006173591412469077,0.013287302683551895,32673,BLR
+compound hot and dry,BLR,+1 K mean temperature at 10 C,1 K,cluster,-0.004179695210777255,0.006080537477007142,32673,BLR
+compound hot and dry,BLR,+1 K mean temperature at 25 C,1 K,cluster,-0.013431919418433774,0.02155882823665516,32673,BLR
+compound hot and dry,BOL,hot_days,10 days,cluster,-0.00250106912415593,0.0019631276653406357,32454,BOL
+compound hot and dry,BOL,dry_days,10 days,cluster,0.0011347356279217346,0.0010394810897299506,32454,BOL
+compound hot and dry,BOL,hot_dry,10 days,cluster,-0.003256674410104793,0.004162514489933816,32454,BOL
+compound hot and dry,BOL,pext,100 mm,cluster,-0.001972862854395876,0.0046558520813437376,32454,BOL
+compound hot and dry,BOL,wet_days,10 days,cluster,-0.0016928139117171025,0.002115343109859686,32454,BOL
+compound hot and dry,BOL,tvar,1 K,cluster,0.006363513518146024,0.013283931684914154,32454,BOL
+compound hot and dry,BOL,+1 K mean temperature at 10 C,1 K,cluster,-0.004359993540592098,0.006129410009285927,32454,BOL
+compound hot and dry,BOL,+1 K mean temperature at 25 C,1 K,cluster,-0.013901177857125994,0.021943544416225428,32454,BOL
+compound hot and dry,BRA,hot_days,10 days,cluster,-0.0031463358985657896,0.0018948617815239806,31936,BRA
+compound hot and dry,BRA,dry_days,10 days,cluster,0.0012030143849494873,0.001032135546829617,31936,BRA
+compound hot and dry,BRA,hot_dry,10 days,cluster,-0.0021701066494749094,0.004119637813517611,31936,BRA
+compound hot and dry,BRA,pext,100 mm,cluster,-0.0025752935513526564,0.004657173687597945,31936,BRA
+compound hot and dry,BRA,wet_days,10 days,cluster,-0.002238883646122927,0.0021265688638769918,31936,BRA
+compound hot and dry,BRA,tvar,1 K,cluster,0.006487904289560696,0.01331800664511839,31936,BRA
+compound hot and dry,BRA,+1 K mean temperature at 10 C,1 K,cluster,-0.005635656131243019,0.006087897005909212,31936,BRA
+compound hot and dry,BRA,+1 K mean temperature at 25 C,1 K,cluster,-0.012495844815845184,0.02282411065256558,31936,BRA
+compound hot and dry,CAN,hot_days,10 days,cluster,-0.002489542137980365,0.0019395595754957363,32439,CAN
+compound hot and dry,CAN,dry_days,10 days,cluster,0.0012387214952618445,0.0010339297506732567,32439,CAN
+compound hot and dry,CAN,hot_dry,10 days,cluster,-0.003355677891973199,0.004136784517456692,32439,CAN
+compound hot and dry,CAN,pext,100 mm,cluster,-0.0017996072572375392,0.004657371453699114,32439,CAN
+compound hot and dry,CAN,wet_days,10 days,cluster,-0.001729941055170363,0.002101201947112632,32439,CAN
+compound hot and dry,CAN,tvar,1 K,cluster,0.005881904496008616,0.013358762149703916,32439,CAN
+compound hot and dry,CAN,+1 K mean temperature at 10 C,1 K,cluster,-0.004192631194492417,0.0061177236186796945,32439,CAN
+compound hot and dry,CAN,+1 K mean temperature at 25 C,1 K,cluster,-0.01344787312698768,0.02243385489391834,32439,CAN
+compound hot and dry,CHE,hot_days,10 days,cluster,-0.00251033853158817,0.0019312692033104338,32533,CHE
+compound hot and dry,CHE,dry_days,10 days,cluster,0.0012695343055452919,0.0010289643363023283,32533,CHE
+compound hot and dry,CHE,hot_dry,10 days,cluster,-0.0034348224526120344,0.0041296042106834605,32533,CHE
+compound hot and dry,CHE,pext,100 mm,cluster,-0.0018482262253435864,0.004654642067995482,32533,CHE
+compound hot and dry,CHE,wet_days,10 days,cluster,-0.0016989037498953469,0.0020850351163441997,32533,CHE
+compound hot and dry,CHE,tvar,1 K,cluster,0.005799850414384484,0.013314903558504513,32533,CHE
+compound hot and dry,CHE,+1 K mean temperature at 10 C,1 K,cluster,-0.0040091172277459996,0.006099170733236229,32533,CHE
+compound hot and dry,CHE,+1 K mean temperature at 25 C,1 K,cluster,-0.013133323158308965,0.021573606382092176,32533,CHE
+compound hot and dry,CHL,hot_days,10 days,cluster,-0.002697530122093455,0.002000623938024482,32339,CHL
+compound hot and dry,CHL,dry_days,10 days,cluster,0.0011128584052174258,0.0010430710483215829,32339,CHL
+compound hot and dry,CHL,hot_dry,10 days,cluster,-0.0034757871426466585,0.004175312633192059,32339,CHL
+compound hot and dry,CHL,pext,100 mm,cluster,-0.0018370958105463058,0.004663498779579469,32339,CHL
+compound hot and dry,CHL,wet_days,10 days,cluster,-0.0020049401880532164,0.0021047311709114164,32339,CHL
+compound hot and dry,CHL,tvar,1 K,cluster,0.006699850641430697,0.013380874697796247,32339,CHL
+compound hot and dry,CHL,+1 K mean temperature at 10 C,1 K,cluster,-0.003975217380889523,0.006136203243830169,32339,CHL
+compound hot and dry,CHL,+1 K mean temperature at 25 C,1 K,cluster,-0.013263615902608474,0.021495452673610724,32339,CHL
+compound hot and dry,CHN,hot_days,10 days,cluster,-0.002796231020137607,0.001989588445336632,31537,CHN
+compound hot and dry,CHN,dry_days,10 days,cluster,0.0012969566269331414,0.0010793869691398685,31537,CHN
+compound hot and dry,CHN,hot_dry,10 days,cluster,-0.0032453084827446534,0.004224797244646999,31537,CHN
+compound hot and dry,CHN,pext,100 mm,cluster,-0.0016726421354481672,0.0047485245598964925,31537,CHN
+compound hot and dry,CHN,wet_days,10 days,cluster,-0.0017060464933796524,0.00213005601906346,31537,CHN
+compound hot and dry,CHN,tvar,1 K,cluster,0.005391789917454398,0.01359130041410715,31537,CHN
+compound hot and dry,CHN,+1 K mean temperature at 10 C,1 K,cluster,-0.0036425226926974077,0.006339267791043305,31537,CHN
+compound hot and dry,CHN,+1 K mean temperature at 25 C,1 K,cluster,-0.01347279387925791,0.021995303150799308,31537,CHN
+compound hot and dry,COL,hot_days,10 days,cluster,-0.0029250898280864563,0.0021711180290106525,31668,COL
+compound hot and dry,COL,dry_days,10 days,cluster,0.001201203057251948,0.0010693814906638992,31668,COL
+compound hot and dry,COL,hot_dry,10 days,cluster,-0.0028379323284049244,0.004341242861720956,31668,COL
+compound hot and dry,COL,pext,100 mm,cluster,-0.0017427586666237172,0.004615076274781829,31668,COL
+compound hot and dry,COL,wet_days,10 days,cluster,-0.0015714583673832343,0.0026577925273753413,31668,COL
+compound hot and dry,COL,tvar,1 K,cluster,0.011458222164391456,0.014601478940342487,31668,COL
+compound hot and dry,COL,+1 K mean temperature at 10 C,1 K,cluster,-0.004874826052511524,0.006158074953049049,31668,COL
+compound hot and dry,COL,+1 K mean temperature at 25 C,1 K,cluster,-0.016200115005928165,0.023753783796673977,31668,COL
+compound hot and dry,CZE,hot_days,10 days,cluster,-0.0025197474643348402,0.0019423911451606627,32421,CZE
+compound hot and dry,CZE,dry_days,10 days,cluster,0.0012269368065780354,0.0010370044322832205,32421,CZE
+compound hot and dry,CZE,hot_dry,10 days,cluster,-0.0032798915608346175,0.004132860251484225,32421,CZE
+compound hot and dry,CZE,pext,100 mm,cluster,-0.0017336864277216874,0.004663730745539996,32421,CZE
+compound hot and dry,CZE,wet_days,10 days,cluster,-0.001692827402263408,0.0020978931665863207,32421,CZE
+compound hot and dry,CZE,tvar,1 K,cluster,0.005841180366594253,0.013411415747538505,32421,CZE
+compound hot and dry,CZE,+1 K mean temperature at 10 C,1 K,cluster,-0.004499495041003262,0.006127361559382548,32421,CZE
+compound hot and dry,CZE,+1 K mean temperature at 25 C,1 K,cluster,-0.013374171390010663,0.02156510676572536,32421,CZE
+compound hot and dry,DEU,hot_days,10 days,cluster,-0.002432315737357421,0.0019422458419004601,32244,DEU
+compound hot and dry,DEU,dry_days,10 days,cluster,0.0012462961121668802,0.0010428921466617625,32244,DEU
+compound hot and dry,DEU,hot_dry,10 days,cluster,-0.0035367858302449147,0.0041489553777574635,32244,DEU
+compound hot and dry,DEU,pext,100 mm,cluster,-0.0018360452284136505,0.004661757146840067,32244,DEU
+compound hot and dry,DEU,wet_days,10 days,cluster,-0.001766256459468283,0.002102590962227638,32244,DEU
+compound hot and dry,DEU,tvar,1 K,cluster,0.0052511780514225125,0.013495883273659155,32244,DEU
+compound hot and dry,DEU,+1 K mean temperature at 10 C,1 K,cluster,-0.004809108804169154,0.006211295206518528,32244,DEU
+compound hot and dry,DEU,+1 K mean temperature at 25 C,1 K,cluster,-0.0138289659717245,0.021655113056401387,32244,DEU
+compound hot and dry,DNK,hot_days,10 days,cluster,-0.002468834933170562,0.0019370744102117465,32600,DNK
+compound hot and dry,DNK,dry_days,10 days,cluster,0.0012630225401964066,0.0010312334003042,32600,DNK
+compound hot and dry,DNK,hot_dry,10 days,cluster,-0.0034665393355643144,0.004156572580753599,32600,DNK
+compound hot and dry,DNK,pext,100 mm,cluster,-0.001847758672982115,0.004654999031578649,32600,DNK
+compound hot and dry,DNK,wet_days,10 days,cluster,-0.0017066140582616626,0.0020947960674568716,32600,DNK
+compound hot and dry,DNK,tvar,1 K,cluster,0.00577694269069029,0.013292563824152686,32600,DNK
+compound hot and dry,DNK,+1 K mean temperature at 10 C,1 K,cluster,-0.004418789409746814,0.006109127781910883,32600,DNK
+compound hot and dry,DNK,+1 K mean temperature at 25 C,1 K,cluster,-0.013447553067620525,0.021586613188572794,32600,DNK
+compound hot and dry,ECU,hot_days,10 days,cluster,-0.0019182793113434755,0.0018254564316857625,32389,ECU
+compound hot and dry,ECU,dry_days,10 days,cluster,0.0012343157203351788,0.001058979440004282,32389,ECU
+compound hot and dry,ECU,hot_dry,10 days,cluster,-0.003103955453089166,0.004152193594654812,32389,ECU
+compound hot and dry,ECU,pext,100 mm,cluster,-0.0018831491029491789,0.00468375421347226,32389,ECU
+compound hot and dry,ECU,wet_days,10 days,cluster,-0.000769509327858467,0.001862881218474189,32389,ECU
+compound hot and dry,ECU,tvar,1 K,cluster,0.00045559564082657544,0.012482441352726822,32389,ECU
+compound hot and dry,ECU,+1 K mean temperature at 10 C,1 K,cluster,-0.0045951784407300845,0.006093595552423067,32389,ECU
+compound hot and dry,ECU,+1 K mean temperature at 25 C,1 K,cluster,-0.01201986241164437,0.021888305609953446,32389,ECU
+compound hot and dry,EGY,hot_days,10 days,cluster,-0.002490053306668762,0.0019319460783060343,32715,EGY
+compound hot and dry,EGY,dry_days,10 days,cluster,0.0012444784418453028,0.0010290614873912207,32715,EGY
+compound hot and dry,EGY,hot_dry,10 days,cluster,-0.003379930146865024,0.004133922661555561,32715,EGY
+compound hot and dry,EGY,pext,100 mm,cluster,-0.0018521391810973425,0.004649803275261143,32715,EGY
+compound hot and dry,EGY,wet_days,10 days,cluster,-0.0017226794440558088,0.002089961825513225,32715,EGY
+compound hot and dry,EGY,tvar,1 K,cluster,0.0057241591527351695,0.01327093404927332,32715,EGY
+compound hot and dry,EGY,+1 K mean temperature at 10 C,1 K,cluster,-0.00426514951232981,0.006071413662416798,32715,EGY
+compound hot and dry,EGY,+1 K mean temperature at 25 C,1 K,cluster,-0.013358039326076942,0.021580006042717016,32715,EGY
+compound hot and dry,ESP,hot_days,10 days,cluster,-0.002434861351716359,0.0019295815244776949,32189,ESP
+compound hot and dry,ESP,dry_days,10 days,cluster,0.0012448734687833776,0.0010379084896929471,32189,ESP
+compound hot and dry,ESP,hot_dry,10 days,cluster,-0.003261277324279292,0.004229216490543069,32189,ESP
+compound hot and dry,ESP,pext,100 mm,cluster,-0.0018436397267193741,0.0046992231742165845,32189,ESP
+compound hot and dry,ESP,wet_days,10 days,cluster,-0.001684726548669761,0.002108959161385177,32189,ESP
+compound hot and dry,ESP,tvar,1 K,cluster,0.008101375634648321,0.013231798158779512,32189,ESP
+compound hot and dry,ESP,+1 K mean temperature at 10 C,1 K,cluster,-0.0030202334470402978,0.006044359323091606,32189,ESP
+compound hot and dry,ESP,+1 K mean temperature at 25 C,1 K,cluster,-0.012454023821982867,0.021997767289850794,32189,ESP
+compound hot and dry,EST,hot_days,10 days,cluster,-0.0023952859994113714,0.001943735431708708,32400,EST
+compound hot and dry,EST,dry_days,10 days,cluster,0.0010247757989978817,0.0010455031640002157,32400,EST
+compound hot and dry,EST,hot_dry,10 days,cluster,-0.0032222547822282695,0.004151499504194524,32400,EST
+compound hot and dry,EST,pext,100 mm,cluster,-0.0019236164994609448,0.004651277506996149,32400,EST
+compound hot and dry,EST,wet_days,10 days,cluster,-0.0015646080363276686,0.0021180155459357094,32400,EST
+compound hot and dry,EST,tvar,1 K,cluster,0.0060244927789092715,0.013458172986991026,32400,EST
+compound hot and dry,EST,+1 K mean temperature at 10 C,1 K,cluster,-0.004163715672894097,0.006146680399116781,32400,EST
+compound hot and dry,EST,+1 K mean temperature at 25 C,1 K,cluster,-0.01317655383126098,0.0215821974153427,32400,EST
+compound hot and dry,ETH,hot_days,10 days,cluster,-0.0024889037944602296,0.001931966340619995,32706,ETH
+compound hot and dry,ETH,dry_days,10 days,cluster,0.0012478325628486882,0.0010284055054782515,32706,ETH
+compound hot and dry,ETH,hot_dry,10 days,cluster,-0.0033885697493768723,0.004134533424688747,32706,ETH
+compound hot and dry,ETH,pext,100 mm,cluster,-0.0018551231037146451,0.004650040263170392,32706,ETH
+compound hot and dry,ETH,wet_days,10 days,cluster,-0.0017148799280892158,0.0020896796302875935,32706,ETH
+compound hot and dry,ETH,tvar,1 K,cluster,0.005720682923564074,0.013269891797488057,32706,ETH
+compound hot and dry,ETH,+1 K mean temperature at 10 C,1 K,cluster,-0.004264444143297909,0.006069867144590928,32706,ETH
+compound hot and dry,ETH,+1 K mean temperature at 25 C,1 K,cluster,-0.013358068691787059,0.021575411333014882,32706,ETH
+compound hot and dry,FIN,hot_days,10 days,cluster,-0.0024834260851089984,0.0019388605072285208,32530,FIN
+compound hot and dry,FIN,dry_days,10 days,cluster,0.0011777307530522222,0.0010383864145457544,32530,FIN
+compound hot and dry,FIN,hot_dry,10 days,cluster,-0.0033270962714922973,0.00412884979849993,32530,FIN
+compound hot and dry,FIN,pext,100 mm,cluster,-0.0018425102154194964,0.004643588030644712,32530,FIN
+compound hot and dry,FIN,wet_days,10 days,cluster,-0.0017351666526095799,0.0020980009792184113,32530,FIN
+compound hot and dry,FIN,tvar,1 K,cluster,0.006103399638392433,0.013594639633976358,32530,FIN
+compound hot and dry,FIN,+1 K mean temperature at 10 C,1 K,cluster,-0.003724434943916841,0.006148720530252914,32530,FIN
+compound hot and dry,FIN,+1 K mean temperature at 25 C,1 K,cluster,-0.013730876348879597,0.021795990439471283,32530,FIN
+compound hot and dry,FRA,hot_days,10 days,cluster,-0.002468351605261101,0.0019383043479935945,32346,FRA
+compound hot and dry,FRA,dry_days,10 days,cluster,0.0013233248894655943,0.0010367582673844909,32346,FRA
+compound hot and dry,FRA,hot_dry,10 days,cluster,-0.003463618439592481,0.004169909868417151,32346,FRA
+compound hot and dry,FRA,pext,100 mm,cluster,-0.0018996273366741938,0.0046594852271552925,32346,FRA
+compound hot and dry,FRA,wet_days,10 days,cluster,-0.0017209114539229649,0.0021041731652686937,32346,FRA
+compound hot and dry,FRA,tvar,1 K,cluster,0.006404121866197744,0.013438722243585223,32346,FRA
+compound hot and dry,FRA,+1 K mean temperature at 10 C,1 K,cluster,-0.004730940650311613,0.006086167236678213,32346,FRA
+compound hot and dry,FRA,+1 K mean temperature at 25 C,1 K,cluster,-0.013723009833070484,0.021635770541000486,32346,FRA
+compound hot and dry,GBR,hot_days,10 days,cluster,-0.002490569429041319,0.0019370014941559601,32615,GBR
+compound hot and dry,GBR,dry_days,10 days,cluster,0.0012410734945836938,0.0010284141258622096,32615,GBR
+compound hot and dry,GBR,hot_dry,10 days,cluster,-0.0032653918316429874,0.004137070664798408,32615,GBR
+compound hot and dry,GBR,pext,100 mm,cluster,-0.0018705805596648788,0.004646702637825099,32615,GBR
+compound hot and dry,GBR,wet_days,10 days,cluster,-0.0017408295005755777,0.0020970101031749034,32615,GBR
+compound hot and dry,GBR,tvar,1 K,cluster,0.005545171688973016,0.013282081288185687,32615,GBR
+compound hot and dry,GBR,+1 K mean temperature at 10 C,1 K,cluster,-0.004392571861378528,0.006083841552826531,32615,GBR
+compound hot and dry,GBR,+1 K mean temperature at 25 C,1 K,cluster,-0.013287815687142497,0.021600513978887983,32615,GBR
+compound hot and dry,GEO,hot_days,10 days,cluster,-0.002491412924187241,0.001931410183580588,32617,GEO
+compound hot and dry,GEO,dry_days,10 days,cluster,0.0012928330532019834,0.001032560036166637,32617,GEO
+compound hot and dry,GEO,hot_dry,10 days,cluster,-0.0034834589021027124,0.004143426556146603,32617,GEO
+compound hot and dry,GEO,pext,100 mm,cluster,-0.001862029536429877,0.004647395569437947,32617,GEO
+compound hot and dry,GEO,wet_days,10 days,cluster,-0.0017135460462094961,0.0020900004343702397,32617,GEO
+compound hot and dry,GEO,tvar,1 K,cluster,0.005879935998664132,0.013312561842240566,32617,GEO
+compound hot and dry,GEO,+1 K mean temperature at 10 C,1 K,cluster,-0.004190924960552573,0.006084419909632933,32617,GEO
+compound hot and dry,GEO,+1 K mean temperature at 25 C,1 K,cluster,-0.013567036579063923,0.02156115487263792,32617,GEO
+compound hot and dry,GRC,hot_days,10 days,cluster,-0.0024210951244508505,0.0019187528854489818,32582,GRC
+compound hot and dry,GRC,dry_days,10 days,cluster,0.0013094461395634855,0.0010265627265342143,32582,GRC
+compound hot and dry,GRC,hot_dry,10 days,cluster,-0.002869747828232066,0.004139152796731786,32582,GRC
+compound hot and dry,GRC,pext,100 mm,cluster,-0.0021959699740436264,0.004619859623946554,32582,GRC
+compound hot and dry,GRC,wet_days,10 days,cluster,-0.001602955626223253,0.0020916506514304,32582,GRC
+compound hot and dry,GRC,tvar,1 K,cluster,0.004702699682936802,0.013264169126345645,32582,GRC
+compound hot and dry,GRC,+1 K mean temperature at 10 C,1 K,cluster,-0.004061069090044462,0.0061048376426101406,32582,GRC
+compound hot and dry,GRC,+1 K mean temperature at 25 C,1 K,cluster,-0.013404292656658483,0.021616681733182284,32582,GRC
+compound hot and dry,GTM,hot_days,10 days,cluster,-0.0024900533066687554,0.001930792320065742,32694,GTM
+compound hot and dry,GTM,dry_days,10 days,cluster,0.0012444784418453047,0.00102844693184467,32694,GTM
+compound hot and dry,GTM,hot_dry,10 days,cluster,-0.0033799301468650346,0.004131453882834524,32694,GTM
+compound hot and dry,GTM,pext,100 mm,cluster,-0.0018521391810973555,0.004647026412626182,32694,GTM
+compound hot and dry,GTM,wet_days,10 days,cluster,-0.001722679444055808,0.002088713700258384,32694,GTM
+compound hot and dry,GTM,tvar,1 K,cluster,0.005724159152735185,0.01326300864711999,32694,GTM
+compound hot and dry,GTM,+1 K mean temperature at 10 C,1 K,cluster,-0.004265149512329811,0.0060677878140219885,32694,GTM
+compound hot and dry,GTM,+1 K mean temperature at 25 C,1 K,cluster,-0.013358039326077063,0.021567118462558633,32694,GTM
+compound hot and dry,HND,hot_days,10 days,cluster,-0.0024443716984380096,0.0019040888707929724,32539,HND
+compound hot and dry,HND,dry_days,10 days,cluster,0.0005756952387282323,0.0007847443549923991,32539,HND
+compound hot and dry,HND,hot_dry,10 days,cluster,-0.002675463197886622,0.004045564419855732,32539,HND
+compound hot and dry,HND,pext,100 mm,cluster,-0.005289987487716994,0.003002455638654581,32539,HND
+compound hot and dry,HND,wet_days,10 days,cluster,-0.0023682447898039725,0.0020111075084551723,32539,HND
+compound hot and dry,HND,tvar,1 K,cluster,0.0023018625168686746,0.013002277956482063,32539,HND
+compound hot and dry,HND,+1 K mean temperature at 10 C,1 K,cluster,-0.0019567722251258943,0.005766318154973493,32539,HND
+compound hot and dry,HND,+1 K mean temperature at 25 C,1 K,cluster,0.004412455392347803,0.01108545159648699,32539,HND
+compound hot and dry,HRV,hot_days,10 days,cluster,-0.0024127460278793957,0.0019255830238936336,32400,HRV
+compound hot and dry,HRV,dry_days,10 days,cluster,0.0012740412300173507,0.001033326080838538,32400,HRV
+compound hot and dry,HRV,hot_dry,10 days,cluster,-0.003402359638282229,0.004178832497493723,32400,HRV
+compound hot and dry,HRV,pext,100 mm,cluster,-0.0020479041012769054,0.004632278323850863,32400,HRV
+compound hot and dry,HRV,wet_days,10 days,cluster,-0.001690116700427645,0.0020903296325346186,32400,HRV
+compound hot and dry,HRV,tvar,1 K,cluster,0.0065211090384084455,0.013391969442732377,32400,HRV
+compound hot and dry,HRV,+1 K mean temperature at 10 C,1 K,cluster,-0.003935702381941335,0.006162797230334672,32400,HRV
+compound hot and dry,HRV,+1 K mean temperature at 25 C,1 K,cluster,-0.013143269720949284,0.021707107108060234,32400,HRV
+compound hot and dry,HUN,hot_days,10 days,cluster,-0.0024115004073396624,0.0019306268276752438,32275,HUN
+compound hot and dry,HUN,dry_days,10 days,cluster,0.0012704548676421054,0.0010347244239599681,32275,HUN
+compound hot and dry,HUN,hot_dry,10 days,cluster,-0.003514804704843098,0.004156436016583055,32275,HUN
+compound hot and dry,HUN,pext,100 mm,cluster,-0.0020019721904706474,0.004660384265189932,32275,HUN
+compound hot and dry,HUN,wet_days,10 days,cluster,-0.0016090442769965483,0.0020924934820001186,32275,HUN
+compound hot and dry,HUN,tvar,1 K,cluster,0.005834159054620577,0.01344873741156786,32275,HUN
+compound hot and dry,HUN,+1 K mean temperature at 10 C,1 K,cluster,-0.0045164643029402705,0.006243790210940991,32275,HUN
+compound hot and dry,HUN,+1 K mean temperature at 25 C,1 K,cluster,-0.013656455036759378,0.021618136407895415,32275,HUN
+compound hot and dry,IDN,hot_days,10 days,cluster,-0.003003596367363733,0.002098905188790738,31776,IDN
+compound hot and dry,IDN,dry_days,10 days,cluster,0.0014449819141131768,0.0010459288015302135,31776,IDN
+compound hot and dry,IDN,hot_dry,10 days,cluster,-0.0028657006413291275,0.0043122804056910675,31776,IDN
+compound hot and dry,IDN,pext,100 mm,cluster,-0.001393014523258975,0.004941148945886266,31776,IDN
+compound hot and dry,IDN,wet_days,10 days,cluster,-0.0030531002107087126,0.0018445957342769987,31776,IDN
+compound hot and dry,IDN,tvar,1 K,cluster,0.004063015206787028,0.013540467124447063,31776,IDN
+compound hot and dry,IDN,+1 K mean temperature at 10 C,1 K,cluster,-0.00385885601902555,0.006308536748153613,31776,IDN
+compound hot and dry,IDN,+1 K mean temperature at 25 C,1 K,cluster,-0.015102435669244225,0.02336714929670283,31776,IDN
+compound hot and dry,IND,hot_days,10 days,cluster,-0.002414446503534806,0.002058773188275896,31636,IND
+compound hot and dry,IND,dry_days,10 days,cluster,0.001086124756709035,0.001080293334757119,31636,IND
+compound hot and dry,IND,hot_dry,10 days,cluster,-0.0034014533609529147,0.004234955565747657,31636,IND
+compound hot and dry,IND,pext,100 mm,cluster,-0.0017963008741658983,0.004986664448283924,31636,IND
+compound hot and dry,IND,wet_days,10 days,cluster,-0.001865802231950695,0.0021360286566314396,31636,IND
+compound hot and dry,IND,tvar,1 K,cluster,0.005500294163871971,0.013443632203253208,31636,IND
+compound hot and dry,IND,+1 K mean temperature at 10 C,1 K,cluster,-0.005706203954327411,0.006070455019821779,31636,IND
+compound hot and dry,IND,+1 K mean temperature at 25 C,1 K,cluster,-0.018407451591192784,0.022909503582090623,31636,IND
+compound hot and dry,IRL,hot_days,10 days,cluster,-0.0024194499861516622,0.0019452008931646176,32174,IRL
+compound hot and dry,IRL,dry_days,10 days,cluster,0.0013527440192040276,0.001026379332919686,32174,IRL
+compound hot and dry,IRL,hot_dry,10 days,cluster,-0.0036877537180838174,0.004165363283430054,32174,IRL
+compound hot and dry,IRL,pext,100 mm,cluster,-0.0016159111423100225,0.004670976609945789,32174,IRL
+compound hot and dry,IRL,wet_days,10 days,cluster,-0.001629867232391701,0.0021107021627667045,32174,IRL
+compound hot and dry,IRL,tvar,1 K,cluster,0.006134798369347971,0.013370922776867498,32174,IRL
+compound hot and dry,IRL,+1 K mean temperature at 10 C,1 K,cluster,-0.005321007069774834,0.006053778191202084,32174,IRL
+compound hot and dry,IRL,+1 K mean temperature at 25 C,1 K,cluster,-0.014286740901796591,0.02166060645806981,32174,IRL
+compound hot and dry,IRN,hot_days,10 days,cluster,-0.0022813583271629467,0.0019348398135486777,32304,IRN
+compound hot and dry,IRN,dry_days,10 days,cluster,0.0012834685510311266,0.0010311216811977337,32304,IRN
+compound hot and dry,IRN,hot_dry,10 days,cluster,-0.0039697279095896355,0.004151640370814349,32304,IRN
+compound hot and dry,IRN,pext,100 mm,cluster,-0.001828704837086803,0.004658224999673832,32304,IRN
+compound hot and dry,IRN,wet_days,10 days,cluster,-0.0018307165112420162,0.0020924878013680224,32304,IRN
+compound hot and dry,IRN,tvar,1 K,cluster,0.004064904447345665,0.013231881899705998,32304,IRN
+compound hot and dry,IRN,+1 K mean temperature at 10 C,1 K,cluster,-0.005546097762671958,0.006058996815759494,32304,IRN
+compound hot and dry,IRN,+1 K mean temperature at 25 C,1 K,cluster,-0.018289957600503448,0.021803604781693266,32304,IRN
+compound hot and dry,ITA,hot_days,10 days,cluster,-0.002074524466615691,0.0018753397352947116,32235,ITA
+compound hot and dry,ITA,dry_days,10 days,cluster,0.0012901111852733935,0.00103951249498853,32235,ITA
+compound hot and dry,ITA,hot_dry,10 days,cluster,-0.0036238786888109177,0.004190669427828898,32235,ITA
+compound hot and dry,ITA,pext,100 mm,cluster,-0.002059527443444636,0.00467735995370602,32235,ITA
+compound hot and dry,ITA,wet_days,10 days,cluster,-0.0015835061278626924,0.0020904654294854785,32235,ITA
+compound hot and dry,ITA,tvar,1 K,cluster,0.009618523967623123,0.01295355353726524,32235,ITA
+compound hot and dry,ITA,+1 K mean temperature at 10 C,1 K,cluster,-0.004494549065334489,0.006121446479062185,32235,ITA
+compound hot and dry,ITA,+1 K mean temperature at 25 C,1 K,cluster,-0.015877386913551336,0.02166223942952568,32235,ITA
+compound hot and dry,JPN,hot_days,10 days,cluster,-0.0020321979130303084,0.001975347254340857,31082,JPN
+compound hot and dry,JPN,dry_days,10 days,cluster,0.0011552160877789858,0.0011125575944506182,31082,JPN
+compound hot and dry,JPN,hot_dry,10 days,cluster,-0.003359187491007363,0.004102536703057833,31082,JPN
+compound hot and dry,JPN,pext,100 mm,cluster,-0.001175670481822199,0.0052370316330488074,31082,JPN
+compound hot and dry,JPN,wet_days,10 days,cluster,-0.0015923221950870882,0.002133487178160606,31082,JPN
+compound hot and dry,JPN,tvar,1 K,cluster,0.0030602631694471825,0.013190882828320354,31082,JPN
+compound hot and dry,JPN,+1 K mean temperature at 10 C,1 K,cluster,-0.005014031903985829,0.006327634573091278,31082,JPN
+compound hot and dry,JPN,+1 K mean temperature at 25 C,1 K,cluster,-0.014083082535378343,0.022033921746291915,31082,JPN
+compound hot and dry,KAZ,hot_days,10 days,cluster,-0.0024687737815978984,0.001929670712326101,32455,KAZ
+compound hot and dry,KAZ,dry_days,10 days,cluster,0.0012953340257324687,0.001044901931266214,32455,KAZ
+compound hot and dry,KAZ,hot_dry,10 days,cluster,-0.0032446831097780347,0.004156897452156876,32455,KAZ
+compound hot and dry,KAZ,pext,100 mm,cluster,-0.0017893775419681567,0.004650562154501026,32455,KAZ
+compound hot and dry,KAZ,wet_days,10 days,cluster,-0.0016469359148916912,0.002095631565127913,32455,KAZ
+compound hot and dry,KAZ,tvar,1 K,cluster,0.005906362509301558,0.01340316795604326,32455,KAZ
+compound hot and dry,KAZ,+1 K mean temperature at 10 C,1 K,cluster,-0.00412112549784382,0.006116544614513437,32455,KAZ
+compound hot and dry,KAZ,+1 K mean temperature at 25 C,1 K,cluster,-0.013201824064613532,0.02154814451417435,32455,KAZ
+compound hot and dry,KEN,hot_days,10 days,cluster,-0.0027454118392922795,0.0019797610301685426,31988,KEN
+compound hot and dry,KEN,dry_days,10 days,cluster,0.0014934489026931915,0.0010178345730581047,31988,KEN
+compound hot and dry,KEN,hot_dry,10 days,cluster,-0.006243586549303047,0.003306529946947757,31988,KEN
+compound hot and dry,KEN,pext,100 mm,cluster,-0.0017553050404521728,0.004798057869737848,31988,KEN
+compound hot and dry,KEN,wet_days,10 days,cluster,-0.0011889210187964673,0.002149944441175694,31988,KEN
+compound hot and dry,KEN,tvar,1 K,cluster,0.0018250437342702888,0.013188208604726902,31988,KEN
+compound hot and dry,KEN,+1 K mean temperature at 10 C,1 K,cluster,-0.004136008110229334,0.006357853251421043,31988,KEN
+compound hot and dry,KEN,+1 K mean temperature at 25 C,1 K,cluster,-0.016054940535561994,0.023684826592253558,31988,KEN
+compound hot and dry,KGZ,hot_days,10 days,cluster,-0.0024510456148327696,0.0019301217323094589,32625,KGZ
+compound hot and dry,KGZ,dry_days,10 days,cluster,0.0012401370960664338,0.0010344560103978423,32625,KGZ
+compound hot and dry,KGZ,hot_dry,10 days,cluster,-0.0035782392394889386,0.004136426265731361,32625,KGZ
+compound hot and dry,KGZ,pext,100 mm,cluster,-0.0018831299731205758,0.004649410425381358,32625,KGZ
+compound hot and dry,KGZ,wet_days,10 days,cluster,-0.0017497666359422262,0.002087108886299637,32625,KGZ
+compound hot and dry,KGZ,tvar,1 K,cluster,0.005687926599131463,0.013302751015873276,32625,KGZ
+compound hot and dry,KGZ,+1 K mean temperature at 10 C,1 K,cluster,-0.004082050562567899,0.006087459468706316,32625,KGZ
+compound hot and dry,KGZ,+1 K mean temperature at 25 C,1 K,cluster,-0.012972582618698282,0.021556149433425802,32625,KGZ
+compound hot and dry,KOR,hot_days,10 days,cluster,-0.0024490070009248375,0.001957059185534126,32237,KOR
+compound hot and dry,KOR,dry_days,10 days,cluster,0.0012835564879945724,0.001069073669322091,32237,KOR
+compound hot and dry,KOR,hot_dry,10 days,cluster,-0.0035263878329077013,0.004126271231241955,32237,KOR
+compound hot and dry,KOR,pext,100 mm,cluster,-0.0018282060139431923,0.004940785657424828,32237,KOR
+compound hot and dry,KOR,wet_days,10 days,cluster,-0.0017588778424842883,0.002102053269872838,32237,KOR
+compound hot and dry,KOR,tvar,1 K,cluster,0.005028714428335567,0.013355320465636077,32237,KOR
+compound hot and dry,KOR,+1 K mean temperature at 10 C,1 K,cluster,-0.004108890476093579,0.0062210220033490655,32237,KOR
+compound hot and dry,KOR,+1 K mean temperature at 25 C,1 K,cluster,-0.013292010547475547,0.02181216511907841,32237,KOR
+compound hot and dry,LAO,hot_days,10 days,cluster,-0.002490053306668755,0.0019319762089555926,32713,LAO
+compound hot and dry,LAO,dry_days,10 days,cluster,0.001244478441845306,0.0010290775366439116,32713,LAO
+compound hot and dry,LAO,hot_dry,10 days,cluster,-0.003379930146865037,0.004133987134252392,32713,LAO
+compound hot and dry,LAO,pext,100 mm,cluster,-0.0018521391810973557,0.004649875793636944,32713,LAO
+compound hot and dry,LAO,wet_days,10 days,cluster,-0.001722679444055808,0.002089994420577627,32713,LAO
+compound hot and dry,LAO,tvar,1 K,cluster,0.005724159152735183,0.013271141022886533,32713,LAO
+compound hot and dry,LAO,+1 K mean temperature at 10 C,1 K,cluster,-0.004265149512329824,0.006071508352241522,32713,LAO
+compound hot and dry,LAO,+1 K mean temperature at 25 C,1 K,cluster,-0.01335803932607705,0.021580342604695494,32713,LAO
+compound hot and dry,LKA,hot_days,10 days,cluster,-0.0025013988182863286,0.0019325323271559142,32679,LKA
+compound hot and dry,LKA,dry_days,10 days,cluster,0.001243503054519409,0.0010286173508241977,32679,LKA
+compound hot and dry,LKA,hot_dry,10 days,cluster,-0.0033856561303058715,0.004131876526088661,32679,LKA
+compound hot and dry,LKA,pext,100 mm,cluster,-0.0018409837941599386,0.004660167677851121,32679,LKA
+compound hot and dry,LKA,wet_days,10 days,cluster,-0.0017254728015308916,0.002089092178010495,32679,LKA
+compound hot and dry,LKA,tvar,1 K,cluster,0.005740565990803276,0.013266188235610094,32679,LKA
+compound hot and dry,LKA,+1 K mean temperature at 10 C,1 K,cluster,-0.004255429049250555,0.006071722784651783,32679,LKA
+compound hot and dry,LKA,+1 K mean temperature at 25 C,1 K,cluster,-0.013435279402894804,0.021605370331523915,32679,LKA
+compound hot and dry,LTU,hot_days,10 days,cluster,-0.002479554581559135,0.0019298277339453837,32575,LTU
+compound hot and dry,LTU,dry_days,10 days,cluster,0.0012278812371288909,0.0010311130168489588,32575,LTU
+compound hot and dry,LTU,hot_dry,10 days,cluster,-0.0033562137324592567,0.004135382739366028,32575,LTU
+compound hot and dry,LTU,pext,100 mm,cluster,-0.0019036613669550153,0.004646731942429197,32575,LTU
+compound hot and dry,LTU,wet_days,10 days,cluster,-0.0017141407282897944,0.0020959378316275376,32575,LTU
+compound hot and dry,LTU,tvar,1 K,cluster,0.00524099040532342,0.01333977118187495,32575,LTU
+compound hot and dry,LTU,+1 K mean temperature at 10 C,1 K,cluster,-0.004330597403073044,0.006113596080828577,32575,LTU
+compound hot and dry,LTU,+1 K mean temperature at 25 C,1 K,cluster,-0.013352470928869816,0.02157589668110531,32575,LTU
+compound hot and dry,LVA,hot_days,10 days,cluster,-0.0024722162070591447,0.001932184068181574,32640,LVA
+compound hot and dry,LVA,dry_days,10 days,cluster,0.00123739276534855,0.0010302572912868114,32640,LVA
+compound hot and dry,LVA,hot_dry,10 days,cluster,-0.0034398712749268033,0.004137838146938549,32640,LVA
+compound hot and dry,LVA,pext,100 mm,cluster,-0.0018835866052143856,0.004647138265248221,32640,LVA
+compound hot and dry,LVA,wet_days,10 days,cluster,-0.0016882735118539099,0.0020931028959368827,32640,LVA
+compound hot and dry,LVA,tvar,1 K,cluster,0.005358480703729698,0.013316709171275351,32640,LVA
+compound hot and dry,LVA,+1 K mean temperature at 10 C,1 K,cluster,-0.004423275634108229,0.006094297559995208,32640,LVA
+compound hot and dry,LVA,+1 K mean temperature at 25 C,1 K,cluster,-0.013705942116508062,0.021594633074267528,32640,LVA
+compound hot and dry,MAR,hot_days,10 days,cluster,-0.002491007697168109,0.0019310964109082091,32670,MAR
+compound hot and dry,MAR,dry_days,10 days,cluster,0.001244283139202535,0.0010282932558486084,32670,MAR
+compound hot and dry,MAR,hot_dry,10 days,cluster,-0.003378696856452693,0.0041321699268580085,32670,MAR
+compound hot and dry,MAR,pext,100 mm,cluster,-0.0018517602180791177,0.004647021436858246,32670,MAR
+compound hot and dry,MAR,wet_days,10 days,cluster,-0.0017224257265184954,0.00208882951115197,32670,MAR
+compound hot and dry,MAR,tvar,1 K,cluster,0.005726124352532513,0.01326239235823955,32670,MAR
+compound hot and dry,MAR,+1 K mean temperature at 10 C,1 K,cluster,-0.0042674384333898545,0.006065884219486751,32670,MAR
+compound hot and dry,MAR,+1 K mean temperature at 25 C,1 K,cluster,-0.013354229671600428,0.02154644755548717,32670,MAR
+compound hot and dry,MEX,hot_days,10 days,cluster,-0.0019856558372665155,0.0017847547307693592,31531,MEX
+compound hot and dry,MEX,dry_days,10 days,cluster,0.0011556084804309988,0.0011063346638358594,31531,MEX
+compound hot and dry,MEX,hot_dry,10 days,cluster,-0.0039844324030408156,0.004360398911807121,31531,MEX
+compound hot and dry,MEX,pext,100 mm,cluster,0.0009257256914695455,0.0042716818170882775,31531,MEX
+compound hot and dry,MEX,wet_days,10 days,cluster,-0.0016489760028564457,0.0022003235782226196,31531,MEX
+compound hot and dry,MEX,tvar,1 K,cluster,0.0011139175706490322,0.01278625067019843,31531,MEX
+compound hot and dry,MEX,+1 K mean temperature at 10 C,1 K,cluster,-0.003121333162440482,0.006267470397926049,31531,MEX
+compound hot and dry,MEX,+1 K mean temperature at 25 C,1 K,cluster,-0.011179298077655487,0.022727154001244046,31531,MEX
+compound hot and dry,MKD,hot_days,10 days,cluster,-0.0025221481329628175,0.0019445087109031256,32579,MKD
+compound hot and dry,MKD,dry_days,10 days,cluster,0.0012785333279184898,0.001030141484284634,32579,MKD
+compound hot and dry,MKD,hot_dry,10 days,cluster,-0.003451861536892883,0.004145749051995545,32579,MKD
+compound hot and dry,MKD,pext,100 mm,cluster,-0.001900830961254625,0.0046526057086235875,32579,MKD
+compound hot and dry,MKD,wet_days,10 days,cluster,-0.0017255214045008406,0.002093602442995522,32579,MKD
+compound hot and dry,MKD,tvar,1 K,cluster,0.005317509064768418,0.0133144158124368,32579,MKD
+compound hot and dry,MKD,+1 K mean temperature at 10 C,1 K,cluster,-0.004604078764039939,0.006086336281063522,32579,MKD
+compound hot and dry,MKD,+1 K mean temperature at 25 C,1 K,cluster,-0.013753361195288468,0.021594875015542764,32579,MKD
+compound hot and dry,MNG,hot_days,10 days,cluster,-0.0024286078297872447,0.001931222217168898,32341,MNG
+compound hot and dry,MNG,dry_days,10 days,cluster,0.001556880730376028,0.0009866778713822392,32341,MNG
+compound hot and dry,MNG,hot_dry,10 days,cluster,-0.003969356677677279,0.004086084015737972,32341,MNG
+compound hot and dry,MNG,pext,100 mm,cluster,-0.001727648183431412,0.0046391089604843685,32341,MNG
+compound hot and dry,MNG,wet_days,10 days,cluster,-0.001475877382532618,0.0020754769254468374,32341,MNG
+compound hot and dry,MNG,tvar,1 K,cluster,0.008721292714548079,0.012907820815083721,32341,MNG
+compound hot and dry,MNG,+1 K mean temperature at 10 C,1 K,cluster,-0.0026475972813028875,0.0061104798963528715,32341,MNG
+compound hot and dry,MNG,+1 K mean temperature at 25 C,1 K,cluster,-0.014977525859664186,0.022343716674032454,32341,MNG
+compound hot and dry,MOZ,hot_days,10 days,cluster,-0.002655537066310096,0.001938443248708861,32528,MOZ
+compound hot and dry,MOZ,dry_days,10 days,cluster,0.001273191891601194,0.0010334596716024102,32528,MOZ
+compound hot and dry,MOZ,hot_dry,10 days,cluster,-0.003437200168126607,0.004143283452846683,32528,MOZ
+compound hot and dry,MOZ,pext,100 mm,cluster,-0.0017247171485701455,0.004694996185334302,32528,MOZ
+compound hot and dry,MOZ,wet_days,10 days,cluster,-0.0017489599254796703,0.002090669237583502,32528,MOZ
+compound hot and dry,MOZ,tvar,1 K,cluster,0.0058721440098351025,0.013280948906657184,32528,MOZ
+compound hot and dry,MOZ,+1 K mean temperature at 10 C,1 K,cluster,-0.004195825168846953,0.0061128770377585715,32528,MOZ
+compound hot and dry,MOZ,+1 K mean temperature at 25 C,1 K,cluster,-0.01227170826034158,0.021905757942713985,32528,MOZ
+compound hot and dry,MYS,hot_days,10 days,cluster,-0.0024714359685804686,0.001950565152026499,32559,MYS
+compound hot and dry,MYS,dry_days,10 days,cluster,0.0012861418606291424,0.001027713278673912,32559,MYS
+compound hot and dry,MYS,hot_dry,10 days,cluster,-0.003512869775092329,0.004170909869512815,32559,MYS
+compound hot and dry,MYS,pext,100 mm,cluster,-0.0019539276328920064,0.004694820184018069,32559,MYS
+compound hot and dry,MYS,wet_days,10 days,cluster,-0.0016651751329425162,0.0020879316791164275,32559,MYS
+compound hot and dry,MYS,tvar,1 K,cluster,0.005790843726982244,0.013275679077559511,32559,MYS
+compound hot and dry,MYS,+1 K mean temperature at 10 C,1 K,cluster,-0.0039136279736752865,0.006053614004786557,32559,MYS
+compound hot and dry,MYS,+1 K mean temperature at 25 C,1 K,cluster,-0.01256463646033686,0.021570153444914593,32559,MYS
+compound hot and dry,NGA,hot_days,10 days,cluster,-0.002490053306668759,0.0019307300323244626,32693,NGA
+compound hot and dry,NGA,dry_days,10 days,cluster,0.001244478441845303,0.0010284137539382486,32693,NGA
+compound hot and dry,NGA,hot_dry,10 days,cluster,-0.0033799301468650225,0.004131320601293208,32693,NGA
+compound hot and dry,NGA,pext,100 mm,cluster,-0.0018521391810973572,0.004646876498615675,32693,NGA
+compound hot and dry,NGA,wet_days,10 days,cluster,-0.0017226794440558075,0.002088646317933155,32693,NGA
+compound hot and dry,NGA,tvar,1 K,cluster,0.005724159152735164,0.013262580779786854,32693,NGA
+compound hot and dry,NGA,+1 K mean temperature at 10 C,1 K,cluster,-0.004265149512329742,0.006067592065960179,32693,NGA
+compound hot and dry,NGA,+1 K mean temperature at 25 C,1 K,cluster,-0.01335803932607707,0.021566422702967828,32693,NGA
+compound hot and dry,NLD,hot_days,10 days,cluster,-0.0025369680773819287,0.0019395753954007137,32463,NLD
+compound hot and dry,NLD,dry_days,10 days,cluster,0.0012184621643423243,0.0010336086607417355,32463,NLD
+compound hot and dry,NLD,hot_dry,10 days,cluster,-0.0031813795993772018,0.004145618631638761,32463,NLD
+compound hot and dry,NLD,pext,100 mm,cluster,-0.0018316064692651796,0.004647993147533993,32463,NLD
+compound hot and dry,NLD,wet_days,10 days,cluster,-0.001711968619028515,0.0020990825413397182,32463,NLD
+compound hot and dry,NLD,tvar,1 K,cluster,0.00600474981972488,0.013321287614188031,32463,NLD
+compound hot and dry,NLD,+1 K mean temperature at 10 C,1 K,cluster,-0.00435824729373375,0.00612473744392734,32463,NLD
+compound hot and dry,NLD,+1 K mean temperature at 25 C,1 K,cluster,-0.01346383456182614,0.021634394247041895,32463,NLD
+compound hot and dry,NOR,hot_days,10 days,cluster,-0.0025571031633336043,0.0019497696319096902,32375,NOR
+compound hot and dry,NOR,dry_days,10 days,cluster,0.0013096461406802296,0.0010304808186227842,32375,NOR
+compound hot and dry,NOR,hot_dry,10 days,cluster,-0.0034412495427110835,0.004151330193091661,32375,NOR
+compound hot and dry,NOR,pext,100 mm,cluster,-0.0019590322555731237,0.004641001735818362,32375,NOR
+compound hot and dry,NOR,wet_days,10 days,cluster,-0.0018268307431142236,0.002099778477950347,32375,NOR
+compound hot and dry,NOR,tvar,1 K,cluster,0.005947070471178206,0.01339791713151329,32375,NOR
+compound hot and dry,NOR,+1 K mean temperature at 10 C,1 K,cluster,-0.004926808227367666,0.006151651740014491,32375,NOR
+compound hot and dry,NOR,+1 K mean temperature at 25 C,1 K,cluster,-0.011917177173005186,0.021460317494716077,32375,NOR
+compound hot and dry,NPL,hot_days,10 days,cluster,-0.002490053306668762,0.0019319460783060343,32715,NPL
+compound hot and dry,NPL,dry_days,10 days,cluster,0.0012444784418453028,0.0010290614873912207,32715,NPL
+compound hot and dry,NPL,hot_dry,10 days,cluster,-0.003379930146865024,0.004133922661555561,32715,NPL
+compound hot and dry,NPL,pext,100 mm,cluster,-0.0018521391810973425,0.004649803275261143,32715,NPL
+compound hot and dry,NPL,wet_days,10 days,cluster,-0.0017226794440558088,0.002089961825513225,32715,NPL
+compound hot and dry,NPL,tvar,1 K,cluster,0.0057241591527351695,0.01327093404927332,32715,NPL
+compound hot and dry,NPL,+1 K mean temperature at 10 C,1 K,cluster,-0.00426514951232981,0.006071413662416798,32715,NPL
+compound hot and dry,NPL,+1 K mean temperature at 25 C,1 K,cluster,-0.013358039326076942,0.021580006042717016,32715,NPL
+compound hot and dry,NZL,hot_days,10 days,cluster,-0.0024678498327858358,0.0019382066014947401,32460,NZL
+compound hot and dry,NZL,dry_days,10 days,cluster,0.0012993596622202434,0.0010275835736350764,32460,NZL
+compound hot and dry,NZL,hot_dry,10 days,cluster,-0.003566030526551592,0.004160178998938031,32460,NZL
+compound hot and dry,NZL,pext,100 mm,cluster,-0.001999976443538348,0.004663152016661124,32460,NZL
+compound hot and dry,NZL,wet_days,10 days,cluster,-0.0017276919118302133,0.002091850081745346,32460,NZL
+compound hot and dry,NZL,tvar,1 K,cluster,0.006045166975641392,0.013281444904342864,32460,NZL
+compound hot and dry,NZL,+1 K mean temperature at 10 C,1 K,cluster,-0.0041911788043740164,0.006071685379791357,32460,NZL
+compound hot and dry,NZL,+1 K mean temperature at 25 C,1 K,cluster,-0.013735084172823125,0.021526970189918615,32460,NZL
+compound hot and dry,PAK,hot_days,10 days,cluster,-0.002415542570404258,0.0019321813044330235,32631,PAK
+compound hot and dry,PAK,dry_days,10 days,cluster,0.0011943308255362264,0.0010264523770421767,32631,PAK
+compound hot and dry,PAK,hot_dry,10 days,cluster,-0.003283055906443651,0.004133735214213278,32631,PAK
+compound hot and dry,PAK,pext,100 mm,cluster,-0.0019413191078711536,0.0046413076155972215,32631,PAK
+compound hot and dry,PAK,wet_days,10 days,cluster,-0.0017184553780809988,0.0020919144658861004,32631,PAK
+compound hot and dry,PAK,tvar,1 K,cluster,0.005011324507095785,0.0132863244927506,32631,PAK
+compound hot and dry,PAK,+1 K mean temperature at 10 C,1 K,cluster,-0.004650171870193024,0.006074235068542688,32631,PAK
+compound hot and dry,PAK,+1 K mean temperature at 25 C,1 K,cluster,-0.01509118455134982,0.021888817178466115,32631,PAK
+compound hot and dry,PAN,hot_days,10 days,cluster,-0.0023027776026722587,0.0019209347729662902,32523,PAN
+compound hot and dry,PAN,dry_days,10 days,cluster,0.0013417234297634327,0.0010320407796182464,32523,PAN
+compound hot and dry,PAN,hot_dry,10 days,cluster,-0.0032085613322446853,0.004246157866474367,32523,PAN
+compound hot and dry,PAN,pext,100 mm,cluster,-0.0019166019235118486,0.004661483553652047,32523,PAN
+compound hot and dry,PAN,wet_days,10 days,cluster,-0.0014962477915384483,0.0020906485775397214,32523,PAN
+compound hot and dry,PAN,tvar,1 K,cluster,0.005875242104270715,0.013246323314583504,32523,PAN
+compound hot and dry,PAN,+1 K mean temperature at 10 C,1 K,cluster,-0.004701798538623698,0.006040426323565987,32523,PAN
+compound hot and dry,PAN,+1 K mean temperature at 25 C,1 K,cluster,-0.014064539815536785,0.021888502160725565,32523,PAN
+compound hot and dry,PER,hot_days,10 days,cluster,-0.0034527431676115343,0.001953795183499636,32047,PER
+compound hot and dry,PER,dry_days,10 days,cluster,0.00122174294401465,0.0010977919579244692,32047,PER
+compound hot and dry,PER,hot_dry,10 days,cluster,-0.002348933824273081,0.00425475260481447,32047,PER
+compound hot and dry,PER,pext,100 mm,cluster,-0.0015676846214849453,0.004707645517160028,32047,PER
+compound hot and dry,PER,wet_days,10 days,cluster,-0.0017758452714690266,0.002148271843772557,32047,PER
+compound hot and dry,PER,tvar,1 K,cluster,0.006130416590387024,0.01343361348492568,32047,PER
+compound hot and dry,PER,+1 K mean temperature at 10 C,1 K,cluster,-0.0028348558390998337,0.006133774068761482,32047,PER
+compound hot and dry,PER,+1 K mean temperature at 25 C,1 K,cluster,-0.011824728761144977,0.022419366086249587,32047,PER
+compound hot and dry,PHL,hot_days,10 days,cluster,-0.0027386516893236233,0.002012362576924383,32156,PHL
+compound hot and dry,PHL,dry_days,10 days,cluster,0.0011931758495292886,0.0010430368410805303,32156,PHL
+compound hot and dry,PHL,hot_dry,10 days,cluster,-0.004082363173983156,0.004213230536050279,32156,PHL
+compound hot and dry,PHL,pext,100 mm,cluster,-0.0021580549934462866,0.004915405668835834,32156,PHL
+compound hot and dry,PHL,wet_days,10 days,cluster,-0.0021850034905342096,0.0021539068059106947,32156,PHL
+compound hot and dry,PHL,tvar,1 K,cluster,0.006397856923585753,0.013486986469595065,32156,PHL
+compound hot and dry,PHL,+1 K mean temperature at 10 C,1 K,cluster,-0.0036106849989765264,0.006031816797608468,32156,PHL
+compound hot and dry,PHL,+1 K mean temperature at 25 C,1 K,cluster,-0.013689340700015143,0.02156968111583482,32156,PHL
+compound hot and dry,POL,hot_days,10 days,cluster,-0.0024980296271444108,0.0019424616461874923,32379,POL
+compound hot and dry,POL,dry_days,10 days,cluster,0.0012533178065736402,0.0010330341008696726,32379,POL
+compound hot and dry,POL,hot_dry,10 days,cluster,-0.00336081065550712,0.004130164521131767,32379,POL
+compound hot and dry,POL,pext,100 mm,cluster,-0.0017469163540558123,0.004679016410343999,32379,POL
+compound hot and dry,POL,wet_days,10 days,cluster,-0.0016959477003375342,0.0020953125234809433,32379,POL
+compound hot and dry,POL,tvar,1 K,cluster,0.005110505657016411,0.013412741469672456,32379,POL
+compound hot and dry,POL,+1 K mean temperature at 10 C,1 K,cluster,-0.0051498680340905535,0.0060645175147078755,32379,POL
+compound hot and dry,POL,+1 K mean temperature at 25 C,1 K,cluster,-0.013582642763953528,0.021593487396568394,32379,POL
+compound hot and dry,PRT,hot_days,10 days,cluster,-0.002497636973846641,0.001933902634722107,32423,PRT
+compound hot and dry,PRT,dry_days,10 days,cluster,0.001288463727540313,0.0010311861450209097,32423,PRT
+compound hot and dry,PRT,hot_dry,10 days,cluster,-0.003213495260198461,0.004159912444208873,32423,PRT
+compound hot and dry,PRT,pext,100 mm,cluster,-0.0018894750908537241,0.00465687180379402,32423,PRT
+compound hot and dry,PRT,wet_days,10 days,cluster,-0.001657234350658652,0.002101115909797969,32423,PRT
+compound hot and dry,PRT,tvar,1 K,cluster,0.006333252341358769,0.01336281081964428,32423,PRT
+compound hot and dry,PRT,+1 K mean temperature at 10 C,1 K,cluster,-0.004183366552988586,0.006122539185982084,32423,PRT
+compound hot and dry,PRT,+1 K mean temperature at 25 C,1 K,cluster,-0.01313945453873661,0.021638918879878385,32423,PRT
+compound hot and dry,PRY,hot_days,10 days,cluster,-0.0024444001565018542,0.0019297249964797542,32617,PRY
+compound hot and dry,PRY,dry_days,10 days,cluster,0.0013039251511440504,0.0010309357948137408,32617,PRY
+compound hot and dry,PRY,hot_dry,10 days,cluster,-0.003453222494569155,0.00413946649256633,32617,PRY
+compound hot and dry,PRY,pext,100 mm,cluster,-0.0020288788385962463,0.00465136144155953,32617,PRY
+compound hot and dry,PRY,wet_days,10 days,cluster,-0.0016341169129293598,0.0020875852033213926,32617,PRY
+compound hot and dry,PRY,tvar,1 K,cluster,0.006046292167595842,0.0132727431541541,32617,PRY
+compound hot and dry,PRY,+1 K mean temperature at 10 C,1 K,cluster,-0.0043668630231126744,0.006072359912749487,32617,PRY
+compound hot and dry,PRY,+1 K mean temperature at 25 C,1 K,cluster,-0.013763151133896954,0.021763010056872124,32617,PRY
+compound hot and dry,ROU,hot_days,10 days,cluster,-0.002803276805275861,0.001953288861921504,31877,ROU
+compound hot and dry,ROU,dry_days,10 days,cluster,0.0012094145680504739,0.0010412140760607412,31877,ROU
+compound hot and dry,ROU,hot_dry,10 days,cluster,-0.0026877103620487315,0.004122731197532641,31877,ROU
+compound hot and dry,ROU,pext,100 mm,cluster,-0.0013610666960590903,0.004692060850457863,31877,ROU
+compound hot and dry,ROU,wet_days,10 days,cluster,-0.0013650264208395796,0.0020785785981673917,31877,ROU
+compound hot and dry,ROU,tvar,1 K,cluster,0.0060508567593975,0.013244787629071386,31877,ROU
+compound hot and dry,ROU,+1 K mean temperature at 10 C,1 K,cluster,-0.00410836299522572,0.006420870945844038,31877,ROU
+compound hot and dry,ROU,+1 K mean temperature at 25 C,1 K,cluster,-0.012481709845351817,0.021501792157099266,31877,ROU
+compound hot and dry,RUS,hot_days,10 days,cluster,-0.002280357113263744,0.001949457755313428,31300,RUS
+compound hot and dry,RUS,dry_days,10 days,cluster,0.0012038706334115867,0.0010700995559535425,31300,RUS
+compound hot and dry,RUS,hot_dry,10 days,cluster,-0.0031454633858357993,0.004239294994699295,31300,RUS
+compound hot and dry,RUS,pext,100 mm,cluster,-0.0022062578626152775,0.004658210635171108,31300,RUS
+compound hot and dry,RUS,wet_days,10 days,cluster,-0.0018555957247536079,0.0021179338232511775,31300,RUS
+compound hot and dry,RUS,tvar,1 K,cluster,0.005211767806248706,0.0143531153404599,31300,RUS
+compound hot and dry,RUS,+1 K mean temperature at 10 C,1 K,cluster,-0.007259398383263123,0.005298360468025494,31300,RUS
+compound hot and dry,RUS,+1 K mean temperature at 25 C,1 K,cluster,-0.010744714951915396,0.021939952733683477,31300,RUS
+compound hot and dry,SRB,hot_days,10 days,cluster,-0.002491056372979281,0.0019305607694979487,32640,SRB
+compound hot and dry,SRB,dry_days,10 days,cluster,0.00124453097765096,0.0010275826915548208,32640,SRB
+compound hot and dry,SRB,hot_dry,10 days,cluster,-0.0033797245897442315,0.004131318546432114,32640,SRB
+compound hot and dry,SRB,pext,100 mm,cluster,-0.0018484721885720875,0.004648773316442348,32640,SRB
+compound hot and dry,SRB,wet_days,10 days,cluster,-0.001722872797858209,0.002089754011397544,32640,SRB
+compound hot and dry,SRB,tvar,1 K,cluster,0.0057234153359191995,0.013266025198643581,32640,SRB
+compound hot and dry,SRB,+1 K mean temperature at 10 C,1 K,cluster,-0.004271013006161781,0.0060730958379563915,32640,SRB
+compound hot and dry,SRB,+1 K mean temperature at 25 C,1 K,cluster,-0.013370948399812115,0.021584858913806387,32640,SRB
+compound hot and dry,SVK,hot_days,10 days,cluster,-0.0024297038695101345,0.0019309086897582922,32547,SVK
+compound hot and dry,SVK,dry_days,10 days,cluster,0.0012666746867001722,0.001033401241068854,32547,SVK
+compound hot and dry,SVK,hot_dry,10 days,cluster,-0.0034891957206943077,0.004139569227116359,32547,SVK
+compound hot and dry,SVK,pext,100 mm,cluster,-0.0018876254835804374,0.004656390257970642,32547,SVK
+compound hot and dry,SVK,wet_days,10 days,cluster,-0.0016733713829903284,0.0020889562024292035,32547,SVK
+compound hot and dry,SVK,tvar,1 K,cluster,0.00537559989900557,0.01332660581113067,32547,SVK
+compound hot and dry,SVK,+1 K mean temperature at 10 C,1 K,cluster,-0.0040904840003075345,0.00611284033274464,32547,SVK
+compound hot and dry,SVK,+1 K mean temperature at 25 C,1 K,cluster,-0.01317618489098192,0.021593228313796797,32547,SVK
+compound hot and dry,SVN,hot_days,10 days,cluster,-0.002516782470364363,0.0019369686292590232,32523,SVN
+compound hot and dry,SVN,dry_days,10 days,cluster,0.0011963329235562823,0.0010279767687036126,32523,SVN
+compound hot and dry,SVN,hot_dry,10 days,cluster,-0.0033517769305830116,0.004146058912285687,32523,SVN
+compound hot and dry,SVN,pext,100 mm,cluster,-0.001581071814993025,0.0046696721337284725,32523,SVN
+compound hot and dry,SVN,wet_days,10 days,cluster,-0.0017558732971709522,0.0020904660797588315,32523,SVN
+compound hot and dry,SVN,tvar,1 K,cluster,0.006224129143981797,0.013365704930509592,32523,SVN
+compound hot and dry,SVN,+1 K mean temperature at 10 C,1 K,cluster,-0.004056451572786416,0.006124430492534265,32523,SVN
+compound hot and dry,SVN,+1 K mean temperature at 25 C,1 K,cluster,-0.013348122874454658,0.021613011120650144,32523,SVN
+compound hot and dry,SWE,hot_days,10 days,cluster,-0.0025553118985895493,0.0019426437053839476,32253,SWE
+compound hot and dry,SWE,dry_days,10 days,cluster,0.0012649021980257792,0.001042852196238828,32253,SWE
+compound hot and dry,SWE,hot_dry,10 days,cluster,-0.003473814601580446,0.004186055469501929,32253,SWE
+compound hot and dry,SWE,pext,100 mm,cluster,-0.0018992864549335427,0.004624694654582692,32253,SWE
+compound hot and dry,SWE,wet_days,10 days,cluster,-0.001622358616453747,0.0021008607721076573,32253,SWE
+compound hot and dry,SWE,tvar,1 K,cluster,0.006220430716619379,0.01345602612890831,32253,SWE
+compound hot and dry,SWE,+1 K mean temperature at 10 C,1 K,cluster,-0.0038097509601827395,0.006190249957048673,32253,SWE
+compound hot and dry,SWE,+1 K mean temperature at 25 C,1 K,cluster,-0.012839802879089686,0.021542140495932498,32253,SWE
+compound hot and dry,THA,hot_days,10 days,cluster,-0.0025065739463741685,0.002059099180482719,31212,THA
+compound hot and dry,THA,dry_days,10 days,cluster,0.0009589150920646421,0.0010088202126953194,31212,THA
+compound hot and dry,THA,hot_dry,10 days,cluster,-0.0026175951785017736,0.004208181137138058,31212,THA
+compound hot and dry,THA,pext,100 mm,cluster,-0.0009424394192388513,0.0048698489333588646,31212,THA
+compound hot and dry,THA,wet_days,10 days,cluster,-0.0018863672519235169,0.002113841491060473,31212,THA
+compound hot and dry,THA,tvar,1 K,cluster,0.0055715262616687095,0.013727910087805537,31212,THA
+compound hot and dry,THA,+1 K mean temperature at 10 C,1 K,cluster,-0.00554600312118284,0.005882372427866124,31212,THA
+compound hot and dry,THA,+1 K mean temperature at 25 C,1 K,cluster,-0.019745760939248125,0.021859214199275324,31212,THA
+compound hot and dry,TUR,hot_days,10 days,cluster,-0.0017845723299857816,0.0018514679437154206,30401,TUR
+compound hot and dry,TUR,dry_days,10 days,cluster,0.0011673270118176917,0.0011374270075501112,30401,TUR
+compound hot and dry,TUR,hot_dry,10 days,cluster,-0.0028084596194683656,0.004801881760501205,30401,TUR
+compound hot and dry,TUR,pext,100 mm,cluster,-0.0018968102980249208,0.004684959461912461,30401,TUR
+compound hot and dry,TUR,wet_days,10 days,cluster,-0.001364448334492348,0.002058118480286267,30401,TUR
+compound hot and dry,TUR,tvar,1 K,cluster,0.0037086637292759062,0.014732755748095811,30401,TUR
+compound hot and dry,TUR,+1 K mean temperature at 10 C,1 K,cluster,-0.0030190857277819306,0.006486887610410952,30401,TUR
+compound hot and dry,TUR,+1 K mean temperature at 25 C,1 K,cluster,-0.010465598431573842,0.02152749094149385,30401,TUR
+compound hot and dry,TZA,hot_days,10 days,cluster,-0.0027546969947838044,0.0019288623519674297,32373,TZA
+compound hot and dry,TZA,dry_days,10 days,cluster,0.0013000281349349807,0.0010260570311083487,32373,TZA
+compound hot and dry,TZA,hot_dry,10 days,cluster,-0.0032491529963661935,0.0041563866482737626,32373,TZA
+compound hot and dry,TZA,pext,100 mm,cluster,-0.0015732014828369165,0.004689096173048305,32373,TZA
+compound hot and dry,TZA,wet_days,10 days,cluster,-0.001585497134427454,0.002088383158583807,32373,TZA
+compound hot and dry,TZA,tvar,1 K,cluster,0.006600437704361695,0.013203147976687627,32373,TZA
+compound hot and dry,TZA,+1 K mean temperature at 10 C,1 K,cluster,-0.003883874992247371,0.00610886887682763,32373,TZA
+compound hot and dry,TZA,+1 K mean temperature at 25 C,1 K,cluster,-0.011872485441015303,0.021667859323780996,32373,TZA
+compound hot and dry,UKR,hot_days,10 days,cluster,-0.002156042691542364,0.0019073981351197481,32158,UKR
+compound hot and dry,UKR,dry_days,10 days,cluster,0.0015028457726518553,0.0010051056252083058,32158,UKR
+compound hot and dry,UKR,hot_dry,10 days,cluster,-0.00459303269491464,0.003960389865913931,32158,UKR
+compound hot and dry,UKR,pext,100 mm,cluster,-0.0018344322390970434,0.004662406579440072,32158,UKR
+compound hot and dry,UKR,wet_days,10 days,cluster,-0.001622357589615987,0.002105449579092534,32158,UKR
+compound hot and dry,UKR,tvar,1 K,cluster,0.010105820419198533,0.012750638789803547,32158,UKR
+compound hot and dry,UKR,+1 K mean temperature at 10 C,1 K,cluster,-0.002840328086066742,0.006017128439526432,32158,UKR
+compound hot and dry,UKR,+1 K mean temperature at 25 C,1 K,cluster,-0.012147760626163339,0.02152686823586375,32158,UKR
+compound hot and dry,URY,hot_days,10 days,cluster,-0.00247361274564889,0.0019301512409149505,32658,URY
+compound hot and dry,URY,dry_days,10 days,cluster,0.001247915364577207,0.0010279990633966882,32658,URY
+compound hot and dry,URY,hot_dry,10 days,cluster,-0.0033721487488871547,0.004131043715237663,32658,URY
+compound hot and dry,URY,pext,100 mm,cluster,-0.0019224289676780552,0.004644179674574004,32658,URY
+compound hot and dry,URY,wet_days,10 days,cluster,-0.0017094692026548783,0.0020895936872135654,32658,URY
+compound hot and dry,URY,tvar,1 K,cluster,0.005797400497891927,0.013269943815877223,32658,URY
+compound hot and dry,URY,+1 K mean temperature at 10 C,1 K,cluster,-0.004235570953256379,0.0060695809488678434,32658,URY
+compound hot and dry,URY,+1 K mean temperature at 25 C,1 K,cluster,-0.013174348716545747,0.021559792570673125,32658,URY
+compound hot and dry,USA,hot_days,10 days,cluster,-0.002435296943391125,0.002021632524891703,30842,USA
+compound hot and dry,USA,dry_days,10 days,cluster,0.0014474282930487044,0.0010725814467066686,30842,USA
+compound hot and dry,USA,hot_dry,10 days,cluster,-0.0032713508992209695,0.004282514131480938,30842,USA
+compound hot and dry,USA,pext,100 mm,cluster,-0.0019178524435552917,0.00583035497114575,30842,USA
+compound hot and dry,USA,wet_days,10 days,cluster,-0.002056248831779245,0.0022922860649837173,30842,USA
+compound hot and dry,USA,tvar,1 K,cluster,0.004354126707112205,0.014479166568705017,30842,USA
+compound hot and dry,USA,+1 K mean temperature at 10 C,1 K,cluster,-0.003130447054127896,0.0066748914556813655,30842,USA
+compound hot and dry,USA,+1 K mean temperature at 25 C,1 K,cluster,-0.014267663913161633,0.02208252571083235,30842,USA
+compound hot and dry,UZB,hot_days,10 days,cluster,-0.0024448254270812027,0.001940230905925068,32407,UZB
+compound hot and dry,UZB,dry_days,10 days,cluster,0.0011506394182816684,0.001026925741494634,32407,UZB
+compound hot and dry,UZB,hot_dry,10 days,cluster,-0.004047971254200778,0.004121940543164148,32407,UZB
+compound hot and dry,UZB,pext,100 mm,cluster,-0.0018108195422711713,0.0046651641936796785,32407,UZB
+compound hot and dry,UZB,wet_days,10 days,cluster,-0.0019027757031470516,0.002088685976271315,32407,UZB
+compound hot and dry,UZB,tvar,1 K,cluster,0.006546278601371705,0.013343081397286646,32407,UZB
+compound hot and dry,UZB,+1 K mean temperature at 10 C,1 K,cluster,-0.004226249356299613,0.006116105808086946,32407,UZB
+compound hot and dry,UZB,+1 K mean temperature at 25 C,1 K,cluster,-0.01170415250954631,0.021415561204354307,32407,UZB
+compound hot and dry,VNM,hot_days,10 days,cluster,-0.0024659858959623963,0.0019869770619828225,31805,VNM
+compound hot and dry,VNM,dry_days,10 days,cluster,0.001344827797427878,0.001043035704142888,31805,VNM
+compound hot and dry,VNM,hot_dry,10 days,cluster,-0.003591555170226331,0.004173759418837568,31805,VNM
+compound hot and dry,VNM,pext,100 mm,cluster,-0.0017763962754961597,0.004877947848583286,31805,VNM
+compound hot and dry,VNM,wet_days,10 days,cluster,-0.0017764289709848752,0.00217267960373134,31805,VNM
+compound hot and dry,VNM,tvar,1 K,cluster,0.005510560364329328,0.013353381518854944,31805,VNM
+compound hot and dry,VNM,+1 K mean temperature at 10 C,1 K,cluster,-0.0046994924047480775,0.006093233780691929,31805,VNM
+compound hot and dry,VNM,+1 K mean temperature at 25 C,1 K,cluster,-0.015035574289981972,0.0224167303279354,31805,VNM
+compound hot and dry,ZAF,hot_days,10 days,cluster,-0.0024716513766744022,0.0019377746165973868,32562,ZAF
+compound hot and dry,ZAF,dry_days,10 days,cluster,0.0013005657717521956,0.0010386273843116648,32562,ZAF
+compound hot and dry,ZAF,hot_dry,10 days,cluster,-0.0034869302501328945,0.0041363657660592155,32562,ZAF
+compound hot and dry,ZAF,pext,100 mm,cluster,-0.001843592532887289,0.0046583574347398215,32562,ZAF
+compound hot and dry,ZAF,wet_days,10 days,cluster,-0.0016995489636600562,0.0020924083158969085,32562,ZAF
+compound hot and dry,ZAF,tvar,1 K,cluster,0.0057115840132898055,0.013274598512047982,32562,ZAF
+compound hot and dry,ZAF,+1 K mean temperature at 10 C,1 K,cluster,-0.003950581102590501,0.006093058171075605,32562,ZAF
+compound hot and dry,ZAF,+1 K mean temperature at 25 C,1 K,cluster,-0.012868984642889048,0.021620162938101324,32562,ZAF

@@ -1,0 +1,116 @@
+spec,case,indicator,per,se_kind,effect,se,n
+single hazards,DOSE V2,heat_days,10 days,cluster,-0.0038357617958727874,0.0027613830348713593,32157
+single hazards,DOSE V2,dry_days,10 days,cluster,0.0013828276161092189,0.0012324205847331128,32157
+single hazards,DOSE V2,pext,100 mm,cluster,-0.002267299315425888,0.00479890496372857,32157
+single hazards,DOSE V2,wet_days,10 days,cluster,-0.001066587008341958,0.0021644095055767887,32157
+single hazards,DOSE V2,tvar,1 K,cluster,0.00741154107207106,0.013370026973785679,32157
+single hazards,DOSE V2,+1 K mean temperature at 10 C,1 K,cluster,-0.005228514780393421,0.006531045167899463,32157
+single hazards,DOSE V2,+1 K mean temperature at 25 C,1 K,cluster,-0.02547278503240172,0.02565375692613425,32157
+single hazards,without Uzbekistan,heat_days,10 days,cluster,-0.0034930953068823926,0.002586820113698999,32407
+single hazards,without Uzbekistan,dry_days,10 days,cluster,0.0004838172141142256,0.0009284751566203703,32407
+single hazards,without Uzbekistan,pext,100 mm,cluster,-0.0016002672897525469,0.004601326690849197,32407
+single hazards,without Uzbekistan,wet_days,10 days,cluster,-0.001953560177044948,0.00205314015061938,32407
+single hazards,without Uzbekistan,tvar,1 K,cluster,0.00695178052568691,0.013470664118359767,32407
+single hazards,without Uzbekistan,+1 K mean temperature at 10 C,1 K,cluster,-0.005069493387503758,0.0062087903434191755,32407
+single hazards,without Uzbekistan,+1 K mean temperature at 25 C,1 K,cluster,-0.015318823132866019,0.022942978052621403,32407
+single hazards,no region trends,heat_days,10 days,cluster,-0.0014347452221928811,0.001949237747534326,32715
+single hazards,no region trends,dry_days,10 days,cluster,0.0008442167511631361,0.0009464669282796075,32715
+single hazards,no region trends,pext,100 mm,cluster,0.0014820527730342128,0.00413339979308529,32715
+single hazards,no region trends,wet_days,10 days,cluster,0.0004523579573162323,0.001723432476615606,32715
+single hazards,no region trends,tvar,1 K,cluster,0.0062033275045895574,0.014561739008805889,32715
+single hazards,no region trends,+1 K mean temperature at 10 C,1 K,cluster,-0.002980370788753635,0.005905749350585831,32715
+single hazards,no region trends,+1 K mean temperature at 25 C,1 K,cluster,-0.013732193161656928,0.021690860937745433,32715
+single hazards,quadratic region trends,heat_days,10 days,cluster,-0.002972718010461339,0.0030878524363205343,32715
+single hazards,quadratic region trends,dry_days,10 days,cluster,0.0008730991751015745,0.0011889370733105125,32715
+single hazards,quadratic region trends,pext,100 mm,cluster,-0.002306079542102293,0.005463038183006055,32715
+single hazards,quadratic region trends,wet_days,10 days,cluster,-0.0006911214047280972,0.0027207722903101984,32715
+single hazards,quadratic region trends,tvar,1 K,cluster,-0.00030899774583592957,0.014639821097483567,32715
+single hazards,quadratic region trends,+1 K mean temperature at 10 C,1 K,cluster,-0.0051866884499022735,0.006085161509558257,32715
+single hazards,quadratic region trends,+1 K mean temperature at 25 C,1 K,cluster,-0.0064475476166900286,0.019425843501143094,32715
+single hazards,from 1990,heat_days,10 days,cluster,-0.0037939076766464208,0.0023890735155734457,27813
+single hazards,from 1990,dry_days,10 days,cluster,0.0002579349945837552,0.0013070506408168854,27813
+single hazards,from 1990,pext,100 mm,cluster,0.0006520917772463927,0.006269453083246239,27813
+single hazards,from 1990,wet_days,10 days,cluster,-0.0019322539612340608,0.002656885243684274,27813
+single hazards,from 1990,tvar,1 K,cluster,-0.0008714971009597429,0.014625834036615402,27813
+single hazards,from 1990,+1 K mean temperature at 10 C,1 K,cluster,-0.0028341774234519877,0.007915390564471842,27813
+single hazards,from 1990,+1 K mean temperature at 25 C,1 K,cluster,-0.023526576574192645,0.029852745817134985,27813
+compound hot and dry,DOSE V2,hot_days,10 days,cluster,-0.0027437780671259486,0.0020583314427827138,32157
+compound hot and dry,DOSE V2,dry_days,10 days,cluster,0.0016556024643812567,0.0011790173299071542,32157
+compound hot and dry,DOSE V2,hot_dry,10 days,cluster,-0.0014231410965442003,0.005140565546830412,32157
+compound hot and dry,DOSE V2,pext,100 mm,cluster,-0.002357893006746971,0.004847796716655235,32157
+compound hot and dry,DOSE V2,wet_days,10 days,cluster,-0.0010416708703290325,0.0022109728470140165,32157
+compound hot and dry,DOSE V2,tvar,1 K,cluster,0.006332790194861793,0.013308388224407929,32157
+compound hot and dry,DOSE V2,+1 K mean temperature at 10 C,1 K,cluster,-0.0035611119835380384,0.006516640523689391,32157
+compound hot and dry,DOSE V2,+1 K mean temperature at 25 C,1 K,cluster,-0.020156086151339823,0.023769633135003455,32157
+compound hot and dry,without Uzbekistan,hot_days,10 days,cluster,-0.0024448254270812027,0.001940230905925068,32407
+compound hot and dry,without Uzbekistan,dry_days,10 days,cluster,0.0011506394182816684,0.001026925741494634,32407
+compound hot and dry,without Uzbekistan,hot_dry,10 days,cluster,-0.004047971254200778,0.004121940543164148,32407
+compound hot and dry,without Uzbekistan,pext,100 mm,cluster,-0.0018108195422711713,0.0046651641936796785,32407
+compound hot and dry,without Uzbekistan,wet_days,10 days,cluster,-0.0019027757031470516,0.002088685976271315,32407
+compound hot and dry,without Uzbekistan,tvar,1 K,cluster,0.006546278601371705,0.013343081397286646,32407
+compound hot and dry,without Uzbekistan,+1 K mean temperature at 10 C,1 K,cluster,-0.004226249356299613,0.006116105808086946,32407
+compound hot and dry,without Uzbekistan,+1 K mean temperature at 25 C,1 K,cluster,-0.01170415250954631,0.021415561204354307,32407
+compound hot and dry,no region trends,hot_days,10 days,cluster,-0.0007941324360928608,0.0014636372432314635,32715
+compound hot and dry,no region trends,dry_days,10 days,cluster,0.001229579345294716,0.0010199564385189141,32715
+compound hot and dry,no region trends,hot_dry,10 days,cluster,-0.002595761756634372,0.003052517588000201,32715
+compound hot and dry,no region trends,pext,100 mm,cluster,0.0013660659324676336,0.004174844351356633,32715
+compound hot and dry,no region trends,wet_days,10 days,cluster,0.0004308324381421581,0.0017497820784319385,32715
+compound hot and dry,no region trends,tvar,1 K,cluster,0.005719096046618428,0.014272587351218594,32715
+compound hot and dry,no region trends,+1 K mean temperature at 10 C,1 K,cluster,-0.002454198558362171,0.006023785606907244,32715
+compound hot and dry,no region trends,+1 K mean temperature at 25 C,1 K,cluster,-0.011387300851060347,0.020809259164547733,32715
+compound hot and dry,quadratic region trends,hot_days,10 days,cluster,-0.0030567033148043597,0.002343251446294142,32715
+compound hot and dry,quadratic region trends,dry_days,10 days,cluster,0.0010241203894534446,0.0012014389183206999,32715
+compound hot and dry,quadratic region trends,hot_dry,10 days,cluster,-0.0006841013730832898,0.0048423349255214436,32715
+compound hot and dry,quadratic region trends,pext,100 mm,cluster,-0.002531972221427016,0.005553753340788328,32715
+compound hot and dry,quadratic region trends,wet_days,10 days,cluster,-0.0008151662595513787,0.002728889134675309,32715
+compound hot and dry,quadratic region trends,tvar,1 K,cluster,-0.000991032906964796,0.01449005101160685,32715
+compound hot and dry,quadratic region trends,+1 K mean temperature at 10 C,1 K,cluster,-0.003681847400038897,0.006075965229462577,32715
+compound hot and dry,quadratic region trends,+1 K mean temperature at 25 C,1 K,cluster,-0.0014985944586827218,0.018000757098955475,32715
+compound hot and dry,from 1990,hot_days,10 days,cluster,-0.002646307250448489,0.0020482423909801975,27813
+compound hot and dry,from 1990,dry_days,10 days,cluster,0.001206564563855541,0.0014230795567440869,27813
+compound hot and dry,from 1990,hot_dry,10 days,cluster,-0.005620994942711408,0.0040557564763400574,27813
+compound hot and dry,from 1990,pext,100 mm,cluster,0.0005361113973100969,0.006265972519239154,27813
+compound hot and dry,from 1990,wet_days,10 days,cluster,-0.0017887303889852972,0.002703894170500976,27813
+compound hot and dry,from 1990,tvar,1 K,cluster,-0.0014638594673234244,0.014423134372968016,27813
+compound hot and dry,from 1990,+1 K mean temperature at 10 C,1 K,cluster,-0.0019783082465078166,0.007758032154460903,27813
+compound hot and dry,from 1990,+1 K mean temperature at 25 C,1 K,cluster,-0.019795703673850598,0.027881684789017525,27813
+record-breaking heat,DOSE V2,heat_days,10 days,cluster,-0.003645331820464921,0.0022017329063922235,28233
+record-breaking heat,DOSE V2,dry_days,10 days,cluster,0.0013743681288953364,0.0016179720440308496,28233
+record-breaking heat,DOSE V2,pext,100 mm,cluster,-0.0035850388252304044,0.007987084888772979,28233
+record-breaking heat,DOSE V2,wet_days,10 days,cluster,-0.000854799243673272,0.002758498468772027,28233
+record-breaking heat,DOSE V2,tvar,1 K,cluster,0.006069299052480362,0.015189748554443307,28233
+record-breaking heat,DOSE V2,tx_record,one record year,cluster,-0.01307652109390663,0.009635684633334777,28233
+record-breaking heat,DOSE V2,+1 K mean temperature at 10 C,1 K,cluster,-0.006560775472860582,0.007821072190124576,28233
+record-breaking heat,DOSE V2,+1 K mean temperature at 25 C,1 K,cluster,-0.03522903934876033,0.03142623454492593,28233
+record-breaking heat,without Uzbekistan,heat_days,10 days,cluster,-0.003157236273808188,0.0020824821903962652,28483
+record-breaking heat,without Uzbekistan,dry_days,10 days,cluster,0.00025675119547432287,0.001263444353951706,28483
+record-breaking heat,without Uzbekistan,pext,100 mm,cluster,-0.002819245112238473,0.007542395250944111,28483
+record-breaking heat,without Uzbekistan,wet_days,10 days,cluster,-0.002000369800918739,0.0025334056581229267,28483
+record-breaking heat,without Uzbekistan,tvar,1 K,cluster,0.004580621554780099,0.015178042852869599,28483
+record-breaking heat,without Uzbekistan,tx_record,one record year,cluster,-0.01394079115469086,0.0100905625800925,28483
+record-breaking heat,without Uzbekistan,+1 K mean temperature at 10 C,1 K,cluster,-0.006085141498572892,0.0076591698582248804,28483
+record-breaking heat,without Uzbekistan,+1 K mean temperature at 25 C,1 K,cluster,-0.022281288891852054,0.02905294020550359,28483
+record-breaking heat,no region trends,heat_days,10 days,cluster,-0.00043214123902309866,0.001864623004974866,28791
+record-breaking heat,no region trends,dry_days,10 days,cluster,0.0005570902573371118,0.0011054543710498545,28791
+record-breaking heat,no region trends,pext,100 mm,cluster,0.0015573985930265825,0.006144361317649137,28791
+record-breaking heat,no region trends,wet_days,10 days,cluster,-0.0001580086103021251,0.0018193749463801924,28791
+record-breaking heat,no region trends,tvar,1 K,cluster,0.004786781785917968,0.016027407222516776,28791
+record-breaking heat,no region trends,tx_record,one record year,cluster,-0.010835389758810259,0.009489832456267479,28791
+record-breaking heat,no region trends,+1 K mean temperature at 10 C,1 K,cluster,-0.0055043466707303075,0.007124681627879384,28791
+record-breaking heat,no region trends,+1 K mean temperature at 25 C,1 K,cluster,-0.021216286391316723,0.026549291321534423,28791
+record-breaking heat,quadratic region trends,heat_days,10 days,cluster,-0.0007688999253916548,0.0027519428733365756,28791
+record-breaking heat,quadratic region trends,dry_days,10 days,cluster,0.0002531922032338058,0.001467966264109625,28791
+record-breaking heat,quadratic region trends,pext,100 mm,cluster,0.0002725665348171074,0.006105982790182115,28791
+record-breaking heat,quadratic region trends,wet_days,10 days,cluster,-0.0008493831035743536,0.003927548160603172,28791
+record-breaking heat,quadratic region trends,tvar,1 K,cluster,-0.002365206247635695,0.016229836346126205,28791
+record-breaking heat,quadratic region trends,tx_record,one record year,cluster,-0.01516211526876817,0.009811550410451276,28791
+record-breaking heat,quadratic region trends,+1 K mean temperature at 10 C,1 K,cluster,-0.0036126206151583843,0.0069965819199760285,28791
+record-breaking heat,quadratic region trends,+1 K mean temperature at 25 C,1 K,cluster,-0.008831739155445441,0.027035683191399217,28791
+record-breaking heat,from 1990,heat_days,10 days,cluster,-0.0033595860925217467,0.002250424621915112,27813
+record-breaking heat,from 1990,dry_days,10 days,cluster,0.00019888552842247786,0.0012907612766645952,27813
+record-breaking heat,from 1990,pext,100 mm,cluster,0.0006482052915572256,0.006292995221232366,27813
+record-breaking heat,from 1990,wet_days,10 days,cluster,-0.002025265316941402,0.002661944469079444,27813
+record-breaking heat,from 1990,tvar,1 K,cluster,-0.00047384822915700134,0.014597777905532171,27813
+record-breaking heat,from 1990,tx_record,one record year,cluster,-0.011334721925867743,0.009468134741158736,27813
+record-breaking heat,from 1990,+1 K mean temperature at 10 C,1 K,cluster,-0.0027962201683766666,0.008080792338097767,27813
+record-breaking heat,from 1990,+1 K mean temperature at 25 C,1 K,cluster,-0.023462124147712704,0.029904527629228076,27813
