@@ -1,0 +1,41 @@
+ radius_km                                                                           term se_kind    pct      t
+    1000.0                                                own hot days, +10 (sum of lags) cluster -0.183 -0.890
+    1000.0                  hot days in surrounding regions, +10 on average (sum of lags) cluster -0.114 -0.254
+    1000.0                      own hot days x share of surrounding regions in a hot year cluster -0.255 -0.748
+    1000.0         own hot days, +10, when no neighbour is in a hot year (this year only) cluster  0.020  0.141
+    1000.0 own hot days, +10, when half the neighbours are in a hot year (this year only) cluster -0.107 -1.151
+    1000.0                                                own hot days, +10 (sum of lags)  conley -0.183 -1.315
+    1000.0                  hot days in surrounding regions, +10 on average (sum of lags)  conley -0.114 -0.432
+    1000.0                      own hot days x share of surrounding regions in a hot year  conley -0.255 -1.137
+    1000.0         own hot days, +10, when no neighbour is in a hot year (this year only)  conley  0.020  0.187
+    1000.0 own hot days, +10, when half the neighbours are in a hot year (this year only)  conley -0.107 -0.991
+    2000.0                                                own hot days, +10 (sum of lags) cluster -0.191 -0.848
+    2000.0                  hot days in surrounding regions, +10 on average (sum of lags) cluster -0.276 -0.411
+    2000.0                      own hot days x share of surrounding regions in a hot year cluster -0.179 -0.417
+    2000.0         own hot days, +10, when no neighbour is in a hot year (this year only) cluster -0.039 -0.223
+    2000.0 own hot days, +10, when half the neighbours are in a hot year (this year only) cluster -0.128 -1.124
+    2000.0                                                own hot days, +10 (sum of lags)  conley -0.191 -1.306
+    2000.0                  hot days in surrounding regions, +10 on average (sum of lags)  conley -0.276 -0.695
+    2000.0                      own hot days x share of surrounding regions in a hot year  conley -0.179 -0.605
+    2000.0         own hot days, +10, when no neighbour is in a hot year (this year only)  conley -0.039 -0.310
+    2000.0 own hot days, +10, when half the neighbours are in a hot year (this year only)  conley -0.128 -1.173
+gradient boosting, out-of-fold skill against zero: -3.18% of residual variance
+hot_days       0.853
+tvar           0.231
+d_tmean        0.202
+L1_dry_days    0.190
+dry_days       0.158
+L1_d_p_m       0.085
+L1_wet_days    0.080
+L1_hot_days    0.012
+L1_pext       -0.035
+hot_dry       -0.043
+treatment             per                        method  theta    se     n    pct      t
+ hot_days         10 days double ML (gradient boosting) -0.005 0.002 32692 -0.460 -1.889
+ hot_days         10 days           linear, same inputs -0.005   NaN 32692 -0.459    NaN
+heat_days         10 days double ML (gradient boosting)  0.002 0.002 32692  0.213  0.995
+heat_days         10 days           linear, same inputs  0.004   NaN 32692  0.432    NaN
+  hot_dry         10 days double ML (gradient boosting) -0.003 0.002 32692 -0.287 -1.497
+  hot_dry         10 days           linear, same inputs -0.003   NaN 32692 -0.263    NaN
+tx_record one record year double ML (gradient boosting) -0.008 0.005 32692 -0.783 -1.527
+tx_record one record year           linear, same inputs -0.009   NaN 32692 -0.866    NaN

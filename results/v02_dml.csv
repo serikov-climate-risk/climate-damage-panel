@@ -1,0 +1,9 @@
+treatment,per,method,theta,se,n
+hot_days,10 days,double ML (gradient boosting),-0.0046002991266130755,0.0024354514037967685,32692
+hot_days,10 days,"linear, same inputs",-0.004585632445874143,,32692
+heat_days,10 days,double ML (gradient boosting),0.0021263707496647645,0.0021373473200192706,32692
+heat_days,10 days,"linear, same inputs",0.004321041955242891,,32692
+hot_dry,10 days,double ML (gradient boosting),-0.0028673779890691095,0.0019148736516782427,32692
+hot_dry,10 days,"linear, same inputs",-0.0026293223492339112,,32692
+tx_record,one record year,double ML (gradient boosting),-0.00782572926476158,0.005124609117324885,32692
+tx_record,one record year,"linear, same inputs",-0.008661308597182006,,32692

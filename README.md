@@ -52,6 +52,47 @@ so it compares the spread and the sign, not the size.
 
 ![Leave one country out](figures/loco.png)
 
+## v0.2: concurrent heat and machine-learning checks
+
+**Concurrent heat in surrounding regions** (`damage/concurrent.py`). Year fixed effects remove anything that hits
+all regions at once, so concurrency is measured locally: the mean hot-day anomaly of the regions within
+1,000 or 2,000 km, and the share of them in a hot year (above their own 80th percentile of hot days). Added to
+the compound specification:
+
+| Term (2,000 km; 1,000 km in brackets) | Effect, % | t, clustered | t, Conley |
+|---|---|---|---|
+| 10 own hot days, this year, when no neighbour is in a hot year | -0.04 (+0.02) | -0.2 | -0.3 |
+| 10 own hot days, this year, when half the neighbours are in a hot year | -0.13 (-0.11) | -1.1 | -1.2 |
+| 10 more hot days on average in surrounding regions (sum of lags 0-3) | -0.28 (-0.11) | -0.4 | -0.7 |
+| 10 own hot days (sum of lags 0-3) | -0.19 (-0.18) | -0.8 | -1.3 |
+
+The point estimates say that own heat costs output mainly when the surrounding regions are hot at the same
+time, and that a region's own heat loss shrinks once its neighbours' heat is in the model. None of it is
+statistically distinguishable from zero. Concurrency across continents, the scale of the circulation patterns
+behind synchronised heatwaves, cannot be separated from year effects in this design.
+
+**Explainable gradient boosting** (`damage/ml.py`). Residual growth (after the same fixed effects and trends)
+on this year's and last year's weather, the region's mean temperature and its income; folds grouped by
+country. Out of sample it predicts worse than zero (-3.2% of residual variance), the same message as the
+cross-validation of the linear models. Permutation importance on the held-out countries still ranks this
+year's hot days first, well ahead of every other input. Its partial dependence falls steadily with hot days
+(about -1.8% of output at 40 extra hot days) and is the same for poorer and richer regions: the flexible model
+does not reproduce the income split of the linear estimates.
+
+**Double machine learning** (partially linear model with gradient-boosting controls, cross-fitted by
+country, errors clustered by country). Effects in the year of the event:
+
+| Treatment | Double ML, % | t | Linear, same inputs, % |
+|---|---|---|---|
+| 10 hot days | -0.46 | -1.9 | -0.46 |
+| 10 compound hot and dry days | -0.29 | -1.5 | -0.26 |
+| Record-breaking hot year | -0.78 | -1.5 | -0.87 |
+| 10 heat days (above p95, given hot days) | +0.21 | +1.0 | +0.43 |
+
+Flexible controls leave the heat estimates where the linear model puts them, so the heat result does not hinge
+on the linear form of the controls. Heat days above the 95th percentile add nothing once hot days above the
+90th are controlled.
+
 ## Stage 1: annual temperature from DOSE
 
 The damage functions most often cited use annual mean temperature only. On DOSE V2.11 (annual temperature and
@@ -125,9 +166,10 @@ python scripts/build_regions.py      # GADM 3.6 level 1 for the DOSE countries -
 python scripts/download_cpc.py       # NOAA CPC daily, 1979-2020 -> region-day series (about 10 GB passes through)
 python scripts/run_annual.py         # stage 1 -> results/annual_*.csv
 python scripts/run_extremes.py       # stage 2 -> results/extremes_*.csv, results/climate_indicators.csv
+python scripts/run_v02.py            # v0.2 -> results/v02_*.csv (concurrent heat, gradient boosting, double ML)
 python scripts/plot.py               # figures/
-pytest -q                            # 6 offline tests: fixed effects against the dummy regression, standard
-                                     # errors, grid weights, regional means with missing cells, indicators
+pytest -q                            # 9 offline tests: fixed effects against the dummy regression, standard
+                                     # errors, grid weights, regional means with missing cells, indicators, concurrency, double ML, importance
 ```
 
 The DOSE files go to `data/raw/dose/` (download links in `damage/data.py`). Data are not committed.
@@ -148,10 +190,9 @@ The DOSE files go to `data/raw/dose/` (download links in `damage/data.py`). Data
 
 - ERA5 (or ERA5-Land) daily data and population weights, to test whether the precipitation and variability
   results depend on the weather data.
-- Compound and record-breaking events defined on grid cells before aggregation, and their interaction with
-  the region's climate and income.
-- Causal-forest or gradient-boosting estimates of heterogeneous effects, checked against the same
-  leave-one-country-out design.
+- Compound and record-breaking events defined on grid cells before aggregation.
+- Concurrency defined by circulation regimes (for example amplified Rossby wave patterns) rather than
+  distance, so that synchronised extremes far apart can be told from common year effects.
 
 ## Data and licences
 

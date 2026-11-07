@@ -1,0 +1,21 @@
+radius_km,term,se_kind,effect,se,n
+1000.0,"own hot days, +10 (sum of lags)",cluster,-0.0018299508684621224,0.002056993368584323,32486
+1000.0,"hot days in surrounding regions, +10 on average (sum of lags)",cluster,-0.001137610906116156,0.004486617115020449,32486
+1000.0,own hot days x share of surrounding regions in a hot year,cluster,-0.0025496490352990876,0.003409247204102343,32486
+1000.0,"own hot days, +10, when no neighbour is in a hot year (this year only)",cluster,0.0002025551784671096,0.00143365894158407,32486
+1000.0,"own hot days, +10, when half the neighbours are in a hot year (this year only)",cluster,-0.0010722693391824341,0.000931668075868634,32486
+1000.0,"own hot days, +10 (sum of lags)",conley,-0.0018299508684621224,0.0013911369268746858,32486
+1000.0,"hot days in surrounding regions, +10 on average (sum of lags)",conley,-0.001137610906116156,0.002630576367260599,32486
+1000.0,own hot days x share of surrounding regions in a hot year,conley,-0.0025496490352990876,0.0022421617413423685,32486
+1000.0,"own hot days, +10, when no neighbour is in a hot year (this year only)",conley,0.0002025551784671096,0.0010837624701401326,32486
+1000.0,"own hot days, +10, when half the neighbours are in a hot year (this year only)",conley,-0.0010722693391824341,0.0010815467244519544,32486
+2000.0,"own hot days, +10 (sum of lags)",cluster,-0.0019093076269359206,0.002250474971122434,32688
+2000.0,"hot days in surrounding regions, +10 on average (sum of lags)",cluster,-0.0027637296022965897,0.006722641781394506,32688
+2000.0,own hot days x share of surrounding regions in a hot year,cluster,-0.00178757452065725,0.004284575742216383,32688
+2000.0,"own hot days, +10, when no neighbour is in a hot year (this year only)",cluster,-0.0003885803346784821,0.001745818944117985,32688
+2000.0,"own hot days, +10, when half the neighbours are in a hot year (this year only)",cluster,-0.0012823675950071071,0.00114069951987785,32688
+2000.0,"own hot days, +10 (sum of lags)",conley,-0.0019093076269359206,0.0014623238828748726,32688
+2000.0,"hot days in surrounding regions, +10 on average (sum of lags)",conley,-0.0027637296022965897,0.003978397666916893,32688
+2000.0,own hot days x share of surrounding regions in a hot year,conley,-0.00178757452065725,0.002955850091164493,32688
+2000.0,"own hot days, +10, when no neighbour is in a hot year (this year only)",conley,-0.0003885803346784821,0.0012537156190499847,32688
+2000.0,"own hot days, +10, when half the neighbours are in a hot year (this year only)",conley,-0.0012823675950071071,0.0010930196956397398,32688
