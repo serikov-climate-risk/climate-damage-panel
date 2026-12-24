@@ -200,3 +200,5 @@ DOSE: Wenz, L., Carr, R. D., Kögel, N., Kotz, M. and Kalkuhl, M. (2023), DOSE -
 sub-national economic output, Scientific Data 10, 425; CC BY 4.0. GADM 3.6 (gadm.org), free for academic and
 non-commercial use, not redistributed. NOAA CPC Global Unified Temperature and Precipitation, provided by
 NOAA PSL, Boulder, Colorado (psl.noaa.gov).
+
+Code: MIT licence. Data keep the licences of their sources.
