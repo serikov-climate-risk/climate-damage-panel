@@ -76,7 +76,7 @@ on this year's and last year's weather, the region's mean temperature and its in
 country. Out of sample it predicts worse than zero (-3.2% of residual variance), the same message as the
 cross-validation of the linear models. Permutation importance on the held-out countries still ranks this
 year's hot days first, well ahead of every other input. Its partial dependence falls steadily with hot days
-(about -1.8% of output at 40 extra hot days) and is the same for poorer and richer regions: the flexible model
+(about -1.2% of output from no extra hot days to 40 extra hot days) and is the same for poorer and richer regions: the flexible model
 does not reproduce the income split of the linear estimates.
 
 **Double machine learning** (partially linear model with gradient-boosting controls, cross-fitted by
@@ -116,7 +116,7 @@ on the output level after four years), standard errors clustered by country:
 - Leaving out one country at a time (83 runs), the level effect at 25 C ranges from -2.3% (without Thailand)
   to +1.8% (without Honduras): one country's data turn a loss into a gain.
 - Years in which DOSE switches to a new statistical source (flagged in the data) carry spurious jumps in
-  growth; dropping them moves the estimates more than any other single choice.
+  growth; dropping them moves the level estimates more than any other single choice.
 - Annual means average away the days on which damage happens. This is the motivation for stage 2.
 
 ## Method
